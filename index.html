@@ -18,34 +18,54 @@
 .final-section .table-row:first-of-type{margin-top:9px}.final-label{font-weight:750}.final-field{border:2px solid #29845d;background:white}
 .work-label{display:block;font-size:.72rem;font-weight:650;line-height:1.35;color:#526a78;margin-bottom:3px}
 .step-prompt{white-space:pre-wrap;border-left:4px solid #166c58;background:#f1f8f4;margin:12px 0;padding:12px 14px;font-weight:650;line-height:1.65;font-size:1rem}.extra-material{border:1px solid var(--line);border-radius:10px;background:#fafcf9;margin-top:12px;padding:10px}.solved-val{font-size:.9rem;text-align:right;font-variant-numeric:tabular-nums;padding:3px 4px}.solved-total{padding:7px 10px;background:#edf4ef;font-size:.83rem}.help>p{margin:7px 0}.help h3{margin:12px 0 5px}.materials h3{font-size:.93rem}.materials p{white-space:pre-wrap}.materials .material-table{font-size:.82rem}.materials .material-table th,.materials .material-table td{padding:5px 3px}
+/* v0.1.7 AI notes — separate editing and long-form reading */
+.ai-search-row{display:flex;gap:8px;align-items:center;margin:8px 0}.ai-search-row input{min-width:0;flex:1;padding:10px;font-size:16px}.ai-note-card{margin:9px 0;border:1px solid #cddbd5;border-radius:10px;background:#fff;padding:0 12px 10px}.ai-note-summary{font-weight:700;color:#174c3e;padding:10px 0;cursor:pointer;overflow-wrap:anywhere}.ai-note-card:not([open]){padding-bottom:0}.ai-note-card .rich-note{margin-top:10px}.ai-note-actions{margin-top:12px}.ai-count{margin:7px 0}
+.note-open{overflow:hidden}.note-overlay{position:fixed;inset:0;z-index:1000;background:#edf3ef;display:flex;justify-content:center;padding:0;overscroll-behavior:contain}.note-overlay[hidden]{display:none!important}.note-window{width:100%;max-width:920px;height:100%;height:100dvh;background:#fff;display:flex;flex-direction:column;min-height:0;box-shadow:0 0 24px #1a3b2920}
+.note-header{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:calc(10px + env(safe-area-inset-top)) 14px 10px;border-bottom:1px solid #d8e2dc;background:#f6faf7}.note-header>div{min-width:0;overflow-wrap:anywhere}.note-header button{flex-shrink:0}.note-scroll{overflow:auto;flex:1;min-height:0;padding:16px;overscroll-behavior:contain;scroll-padding-top:135px}.note-scroll[hidden]{display:none!important}.note-footer{display:flex;gap:8px;justify-content:flex-end;border-top:1px solid #d8e2dc;background:#f6faf7;padding:9px 14px calc(9px + env(safe-area-inset-bottom))}.note-status{padding:4px 14px;background:#fff;font-size:.8rem;min-height:24px}.note-label{display:block;font-weight:650;margin:0 0 10px}.note-label input{display:block;width:100%;margin-top:4px;font-size:16px}.note-tools{position:sticky;top:0;z-index:10;display:flex;flex-wrap:wrap;gap:5px;background:#eff5f1;border:1px solid #cddbd5;border-radius:9px;margin:12px 0 8px;padding:7px;max-height:34dvh;overflow:auto}.note-tool{font-size:.82rem;min-height:36px;padding:5px 9px;white-space:nowrap}.bold-tool{font-weight:800}.italic-tool{font-style:italic}.underline-tool{text-decoration:underline}.rich-note{font-size:16px;line-height:1.85;color:#202b27;overflow-wrap:anywhere;word-break:normal;white-space:pre-wrap;max-width:100%;min-width:0}.rich-note p,.rich-note div{margin:.4em 0}.rich-note h1,.rich-note h2,.rich-note h3,.rich-note h4,.rich-note h5,.rich-note h6{margin:1em 0 .35em;line-height:1.5;font-weight:750;color:#174c3e;white-space:normal}.rich-note h1{font-size:1.5em}.rich-note h2{font-size:1.3em;border-bottom:1px solid #dce5df;padding-bottom:.2em}.rich-note h3{font-size:1.12em}.rich-note ul,.rich-note ol{padding-left:1.7em;margin:.4em 0}.rich-note blockquote{margin:.7em 0;border-left:4px solid #91baaa;padding:.3em .8em;background:#f1f7f3}.rich-note table{border-collapse:collapse;display:block;max-width:100%;overflow-x:auto;margin:.8em 0;white-space:normal}.rich-note td,.rich-note th{border:1px solid #bfcdc5;min-width:66px;padding:7px;text-align:left;vertical-align:top}.rich-note th{background:#e7f0eb}.rich-note pre{white-space:pre-wrap;background:#f1f5f3;padding:10px;border-radius:6px}.rich-note code{font-family:monospace;background:#f1f5f3;padding:1px 3px}.rich-note hr{border:0;border-top:1px solid #cddbd5;margin:1em 0}.note-editor{min-height:260px;padding:12px;border:2px solid #9bbbae;border-radius:9px;background:#fff;outline-color:#166c58;white-space:pre-wrap;caret-color:#111}.note-editor:empty:before{content:attr(data-placeholder);color:#82978d;pointer-events:none}.note-window textarea{width:100%;font-size:16px;margin:8px 0}.note-window [hidden]{display:none!important}
+@media(max-width:600px){.note-scroll{padding:10px}.note-tools{gap:4px;padding:5px;max-height:30dvh}.note-tool{min-height:42px;padding:5px 7px}.note-header{padding-left:10px;padding-right:10px}.note-footer{justify-content:stretch}.note-footer button{flex:1}.note-editor{min-height:240px;padding:9px}.rich-note td,.rich-note th{padding:6px;min-width:55px}}
+/* v0.1.8 guided worksheet */
+.answer-mode{margin:12px 0 16px}.answer-mode-buttons{display:flex;gap:7px}.answer-mode-buttons button{flex:1;font-size:.94rem}.answer-mode .muted{margin-top:7px}.guide-section{margin:12px 0}.guide-intro{border:1px solid #b4d3c3;background:#eef8f1;padding:12px;border-radius:12px}.guide-intro h2{font-size:1.1rem;color:#135b43}.guide-intro p{font-size:.87rem;margin-top:5px;line-height:1.65}.guide-progress{font-size:.8rem!important;font-weight:750;color:#166c58}.guide-card{border:1px solid #cfddd5;border-radius:12px;background:#fff;margin:12px 0;overflow:hidden}.guide-card-heading{display:flex;align-items:center;gap:9px;padding:10px 12px;background:#e8f3ec;color:#1b5342}.guide-number{width:26px;height:26px;flex:0 0 26px;display:grid;place-items:center;background:#166c58;color:white;border-radius:50%;font-weight:700;font-size:.85rem}.guide-card-heading h3{font-size:1rem}.guide-explanation{padding:12px;font-size:.94rem;line-height:1.75}.guide-row{padding:10px 10px 12px;border-top:1px solid #e1e9e3;background:#fcfdfc}.guide-row-title{font-size:.8rem;color:#506b60;font-weight:750;margin-bottom:7px}.guide-formula{display:flex;flex-wrap:wrap;align-items:flex-end;gap:8px 7px}.guide-term{display:flex;align-items:flex-end;gap:5px;min-width:0;max-width:100%}.guide-symbol{font-weight:800;font-size:1.05rem;line-height:44px;flex-shrink:0}.guide-slot{min-width:72px;max-width:156px;flex:0 1 auto}.guide-label{display:block;min-height:20px;font-size:.73rem;line-height:1.35;font-weight:680;color:#436252;max-width:140px;overflow-wrap:anywhere}.guide-value{display:flex;align-items:center;gap:3px;position:relative}.guide-input{width:76px;min-width:68px;min-height:44px;text-align:right;background:#fff;border:1.5px solid #9fbead;padding:7px 6px;font-size:16px}.guide-input::placeholder{color:#9aaea3}.guide-mark{font-size:.75rem;font-weight:700;position:absolute;right:3px;top:-16px}.guide-mark.correct{color:#15743e}.guide-mark.wrong,.guide-mark.invalid{color:#a33122}.guide-unit{font-size:.72rem;white-space:nowrap;color:#52675c}.guide-final-slot{padding:5px 7px 6px;border:2px solid #25845a;background:#edf9f1;border-radius:9px;max-width:190px}.guide-final-slot .guide-label{color:#135b43;font-weight:750}.guide-final-slot .guide-input{border:2px solid #29845d}.guide-fraction{display:flex;flex-direction:column;gap:5px;max-width:100%;min-width:0;text-align:center}.guide-numerator{border-bottom:2px solid #29483c;padding:0 2px 6px}.guide-denominator{padding:1px 2px 0}.guide-fraction .guide-formula{justify-content:center}.guide-card-actions{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 12px;border-top:1px solid #dbe7df}.guide-card-actions button{font-size:.82rem}.guide-next{border:1px solid #c9ddd1;padding:12px;border-radius:10px;background:#f2f8f4}.guide-next button{width:100%;margin-top:8px}
+@media(max-width:420px){.guide-formula{gap:7px 4px}.guide-term{gap:3px}.guide-input{width:68px;min-width:62px;padding:5px 3px}.guide-slot{min-width:66px;max-width:125px}.guide-label{font-size:.7rem}.guide-unit{font-size:.68rem}.guide-row{padding:8px}.guide-final-slot{max-width:155px}.guide-final-slot .guide-label{max-width:140px}.guide-explanation{padding:10px}}
+.guide-value{margin-bottom:13px}.guide-mark{top:auto;bottom:-15px;left:3px;right:auto}.guide-symbol{margin-bottom:13px}.guide-fraction .guide-term{align-items:flex-end}
+/* v0.1.9 材料勘定：借方・貸方を並べ、金額と合計は手入力 */
+.guide-account{padding:10px;background:#f8fbf9;border-block:1px solid #dbe7df}.guide-ledger{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-top:2px solid #365b49}.guide-ledger-side{min-width:0;display:flex;flex-direction:column;padding:5px 7px}.guide-ledger-side+ .guide-ledger-side{border-left:2px solid #365b49}.guide-ledger-head{text-align:center;font-weight:750;font-size:.82rem;margin-bottom:6px}.guide-ledger-row{display:flex;justify-content:space-between;align-items:center;gap:5px;min-height:34px;padding:4px 0;font-size:.84rem}.guide-ledger-row .guide-slot{max-width:100%;width:100%}.guide-ledger-row .guide-value{justify-content:flex-start}.guide-ledger-row .guide-label{max-width:none}.guide-ledger-row.guide-total{margin-top:auto;border-top:1px solid #91b4a2;padding-top:7px}.guide-ledger-row strong{white-space:nowrap}.guide-ledger-row span{overflow-wrap:anywhere}@media(max-width:375px){.guide-ledger-side{padding:4px}.guide-ledger-row .guide-input{width:65px;min-width:55px}}
 </style></head><body>
 <header class="top"><div><div class="mark">Cost Lab</div><small>簿記1級　工業簿記・原価計算</small></div><button class="top-button small" id="settingsBtn">設定・データ</button></header>
 <main class="shell">
 <section class="panel intro">
- <div class="titleline"><span class="flag">第2章 材料費会計</span><span class="muted">v0.1.6 · Phase 1 · Lv1</span></div>
+ <div class="titleline"><span class="flag">第2章 材料費会計</span><span class="muted">v0.1.9 · Phase 1 · Lv1</span></div>
  <div id="catalogNote" class="notice"></div>
  <label for="qselect" class="section-label">演習を選択</label><select id="qselect"></select><label>絞り込み <select id="studyFilter"><option value="all">全問</option><option value="star">星付き</option><option value="bookmark">ブックマーク</option><option value="review">復習日到来</option><option value="A">教材 A</option><option value="B">教材 B</option></select></label>
  <div class="status" id="saveStatus" role="status">保存読込中</div>
  <div id="dataPanel" hidden><div class="separator"></div><h3>個人用問題パック</h3><p class="muted">収録済み教材は自動表示されます。追加パックの取り込みは任意です。既存問題の上書きは行いません。</p><input type="file" accept=".json,application/json" id="packFile"><div id="importMsg" class="msg" hidden></div><div class="actions"><button id="backup">学習データを出力</button><button id="fixtureMode">検証用を表示</button></div><p class="muted">MVPは端末内ローカル保存。自動同期・復元統合・PWAは未対応。ファイル名やURLを変えると環境によって保存が別になります。</p></div>
 </section>
 <section id="exercise" class="panel">
- <div class="titleline"><span id="sourceTag" class="flag"></span><span class="muted">Lv1 図枠あり</span></div>
- <h1 id="qtitle"></h1><div id="studyMeta"></div><p id="prompt" class="prompt"></p>
+ <div class="titleline"><span id="sourceTag" class="flag"></span><span id="modeLabel" class="muted">Lv1 図枠あり</span></div>
+ <h1 id="qtitle"></h1><div id="studyMeta"></div><p id="prompt" class="prompt"></p><div class="answer-mode"><div class="answer-mode-buttons" role="group" aria-label="解答モード"><button id="normalModeBtn" class="primary" type="button">通常モード</button><button id="guideModeBtn" type="button">ガイドモード</button></div><p class="muted" id="modeHelp"></p></div>
  <details id="materialDetails" open class="details"><summary>問題資料</summary><div id="materials" class="materials"></div></details>
  <div class="stepbar"><button id="prevStep" aria-label="前の小問">‹ 前</button><div id="stepTitle" class="step-title"></div><button id="nextStep" aria-label="次の小問">次 ›</button></div>
  <div id="stepExtra" class="materials extra-material" hidden></div><div id="stepPrompt" class="step-prompt" hidden></div><div id="diagrams"></div>
- <p class="muted">青い欄は自分の下書きの参照値です。最終解答には自分で転記・入力してください。先の小問の参照は、先にその小問を解いてください。</p>
+ <p id="normalAdvice" class="muted">青い欄は自分の下書きの参照値です。最終解答には自分で転記・入力してください。先の小問の参照は、先にその小問を解いてください。</p>
  <div class="actions"><button id="stepGrade">この小問を採点</button><button id="allGrade" class="primary">全小問を採点</button></div>
  <div id="gradeMsg" class="msg" hidden role="status"></div>
  <div class="actions"><button id="hintBtn">選択欄のヒント</button><button id="explainBtn">簡易解答</button><button id="detailBtn">詳細解説</button></div>
  <div id="hintMsg" class="msg" hidden></div><div id="explanation" class="help" hidden></div>
- <details class="details"><summary>AI追加解説（貼り付け・保存）</summary><div id="aiNotes"></div><button id="addAi">＋ 解説を追加</button></details><details class="details"><summary>自由計算メモ</summary><textarea id="memo" class="memo" placeholder="計算式・判断を書き残す"></textarea></details>
+ <details class="details" id="aiSection"><summary>AI追加解説・ノート</summary><div class="ai-search-row"><input id="aiSearch" type="search" placeholder="全問題の解説を全文検索" aria-label="全問題の解説を全文検索"><button id="aiSearchClear" type="button">解除</button></div><div id="aiNotes"></div><button id="addAi" class="primary">＋ 解説を追加</button></details><details class="details"><summary>自由計算メモ</summary><textarea id="memo" class="memo" placeholder="計算式・判断を書き残す"></textarea></details>
  <details class="details"><summary>この問題の採点履歴</summary><div id="attempts"></div></details>
  <div class="actions"><button id="prevQ">前の問題</button><button id="retry">白紙再挑戦</button><button id="nextQ">次の問題</button></div>
 </section>
 </main>
 <div class="dock"><div class="dock-inner"><button id="materialBtn">資料へ</button><button id="calcBtn">電卓</button><button class="primary" id="dockGrade">途中採点</button></div></div>
 <aside id="calc" class="calc" hidden aria-label="電卓"><div class="calc-title"><strong>電卓</strong><button id="calcClose" class="small">閉じる</button></div><input id="calcDisplay" class="calc-display" inputmode="none" readonly aria-label="計算式"><div class="calc-grid" id="calcKeys"></div><p id="calcError" class="status err"></p><p id="target" class="calc-target"></p><button class="primary" id="transfer" style="width:100%;margin-top:7px">選択欄へ転記</button><div id="calcHistory" class="calc-history"></div></aside>
+<div id="noteOverlay" class="note-overlay" hidden role="dialog" aria-modal="true" aria-label="AI追加解説">
+<div class="note-window"><header class="note-header"><div><strong id="noteHeading">AI追加解説</strong><div id="noteContext" class="muted"></div></div><button id="noteClose" type="button">閉じる</button></header>
+<div id="noteRead" class="note-scroll"><div id="noteReadMeta" class="muted"></div><article id="noteReadBody" class="rich-note"></article></div>
+<div id="noteEdit" class="note-scroll" hidden><label class="note-label">タイトル<input id="noteTitle" placeholder="解説タイトル"></label><label class="note-label">出典<input id="noteSource" placeholder="ChatGPTなど"></label>
+<p class="muted">解説を貼り付けて文字を選択し、装飾できます。編集中も自動保存されます。</p>
+<div id="noteTools" class="note-tools" aria-label="文字装飾"></div>
+<div id="noteEditor" class="rich-note note-editor" contenteditable="true" role="textbox" aria-multiline="true" aria-label="解説本文" data-placeholder="ここにAI解説を貼り付け"></div>
+<button id="noteMarkdownToggle" type="button">Markdownを貼り付けて整形</button><div id="noteMarkdownPanel" hidden><textarea id="noteMarkdown" rows="6" placeholder="Markdown原文を貼り付け"></textarea><button id="noteMarkdownInsert" type="button">本文に追加</button></div>
+</div><div id="noteStatus" class="note-status status" role="status"></div><footer class="note-footer"><button id="noteCopy" type="button">コピー</button><button id="noteEditBtn" type="button">編集</button><button id="noteSave" type="button" class="primary" hidden>保存して閲覧</button></footer></div></div>
 <script>const BUILTIN_FIXTURE={
   "appId": "boki-cost-lab",
   "schemaVersion": 1,
@@ -7808,21 +7828,7 @@ const CH02_PRESENTATION={
     "steps": {
       "purchase": {
         "prompt": "当月に仕入れた①材料Xの購入原価、②材料Yの購入原価を求めなさい。",
-        "works": [
-          {
-            "title": "材料Xの購入原価",
-            "fields": [
-              "xf",
-              "xnet"
-            ]
-          },
-          {
-            "title": "材料Yの購入原価",
-            "fields": [
-              "yf"
-            ]
-          }
-        ],
+        "works": [],
         "boxes": [],
         "extra": []
       },
@@ -7842,7 +7848,6 @@ const CH02_PRESENTATION={
           {
             "title": "棚卸減耗数量",
             "fields": [
-              "xloss",
               "xnormalq",
               "xabnormalq"
             ]
@@ -7852,6 +7857,2104 @@ const CH02_PRESENTATION={
         "extra": []
       }
     }
+  }
+}
+;
+const CH02_GUIDE={
+  "cost-wb-2-1": {
+    "all": [
+      {
+        "id": "purchase",
+        "title": "当月購入原価を求める",
+        "explain": "購入原価に算入すべき副費を集計し、送り状価額に加える。",
+        "rows": [
+          {
+            "id": "fees",
+            "title": "算入対象の副費",
+            "tokens": [
+              {
+                "label": "引取運賃",
+                "value": 12,
+                "unit": "JPY",
+                "id": "g-all-purchase-fees-freight"
+              },
+              "＋",
+              {
+                "label": "保険料",
+                "value": 8,
+                "unit": "JPY",
+                "id": "g-all-purchase-fees-insurance"
+              },
+              "＋",
+              {
+                "label": "買入手数料",
+                "value": 6,
+                "unit": "JPY",
+                "id": "g-all-purchase-fees-broker"
+              },
+              "＋",
+              {
+                "label": "保管費",
+                "value": 12,
+                "unit": "JPY",
+                "id": "g-all-purchase-fees-storage"
+              },
+              "＋",
+              {
+                "label": "購入事務費",
+                "value": 8,
+                "unit": "JPY",
+                "id": "g-all-purchase-fees-admin"
+              },
+              "＋",
+              {
+                "label": "関税",
+                "value": 4,
+                "unit": "JPY",
+                "id": "g-all-purchase-fees-tariff"
+              },
+              "＝",
+              {
+                "label": "副費合計",
+                "value": 50,
+                "unit": "JPY",
+                "id": "g-all-purchase-fees-sum"
+              }
+            ]
+          },
+          {
+            "id": "cost",
+            "title": "購入原価",
+            "tokens": [
+              {
+                "label": "送り状価額",
+                "value": 400,
+                "unit": "JPY",
+                "id": "g-all-purchase-cost-invoice"
+              },
+              "＋",
+              {
+                "label": "算入副費",
+                "value": 50,
+                "unit": "JPY",
+                "id": "g-all-purchase-cost-fees"
+              },
+              "＝",
+              {
+                "label": "購入原価",
+                "value": 450,
+                "unit": "JPY",
+                "id": "g-all-purchase-cost-cost"
+              }
+            ]
+          }
+        ],
+        "supplement": [
+          "外部副費30円・内部副費20円の双方を材料勘定の借方に加える。"
+        ]
+      },
+      {
+        "id": "average",
+        "title": "総平均法で消費単価を求める",
+        "explain": "月初在庫と当月購入の原価・数量をそれぞれ合計し、原価合計を数量合計で割る。",
+        "rows": [
+          {
+            "id": "avg",
+            "title": "総平均法による消費単価",
+            "tokens": [
+              {
+                "fraction": [
+                  [
+                    {
+                      "label": "月初購入原価",
+                      "value": 80,
+                      "unit": "JPY",
+                      "id": "g-all-average-avg-opening-amount"
+                    },
+                    "＋",
+                    {
+                      "label": "当月購入原価",
+                      "value": 450,
+                      "unit": "JPY",
+                      "id": "g-all-average-avg-purchase-amount"
+                    }
+                  ],
+                  [
+                    {
+                      "label": "月初数量",
+                      "value": 20,
+                      "unit": "kg",
+                      "id": "g-all-average-avg-opening-qty"
+                    },
+                    "＋",
+                    {
+                      "label": "当月購入数量",
+                      "value": 80,
+                      "unit": "kg",
+                      "id": "g-all-average-avg-purchase-qty"
+                    }
+                  ]
+                ]
+              },
+              "＝",
+              {
+                "label": "消費単価",
+                "value": 5.3,
+                "unit": "JPY/kg",
+                "finalFieldId": "all-unit",
+                "id": "g-all-average-avg-answer"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "ext": [
+      {
+        "id": "purchase",
+        "title": "当月購入原価を求める",
+        "explain": "購入原価に算入すべき副費を集計し、送り状価額に加える。",
+        "rows": [
+          {
+            "id": "fees",
+            "title": "算入対象の副費",
+            "tokens": [
+              {
+                "label": "引取運賃",
+                "value": 12,
+                "unit": "JPY",
+                "id": "g-ext-purchase-fees-freight"
+              },
+              "＋",
+              {
+                "label": "保険料",
+                "value": 8,
+                "unit": "JPY",
+                "id": "g-ext-purchase-fees-insurance"
+              },
+              "＋",
+              {
+                "label": "買入手数料",
+                "value": 6,
+                "unit": "JPY",
+                "id": "g-ext-purchase-fees-broker"
+              },
+              "＋",
+              {
+                "label": "関税",
+                "value": 4,
+                "unit": "JPY",
+                "id": "g-ext-purchase-fees-tariff"
+              },
+              "＝",
+              {
+                "label": "副費合計",
+                "value": 30,
+                "unit": "JPY",
+                "id": "g-ext-purchase-fees-sum"
+              }
+            ]
+          },
+          {
+            "id": "cost",
+            "title": "購入原価",
+            "tokens": [
+              {
+                "label": "送り状価額",
+                "value": 400,
+                "unit": "JPY",
+                "id": "g-ext-purchase-cost-invoice"
+              },
+              "＋",
+              {
+                "label": "算入副費",
+                "value": 30,
+                "unit": "JPY",
+                "id": "g-ext-purchase-cost-fees"
+              },
+              "＝",
+              {
+                "label": "購入原価",
+                "value": 430,
+                "unit": "JPY",
+                "id": "g-ext-purchase-cost-cost"
+              }
+            ]
+          }
+        ],
+        "supplement": [
+          "外部副費30円だけを材料勘定に加える。内部副費20円は購入原価に含めず、間接経費等として処理する。荷役費も外部副費に該当するが、この資料にはない。"
+        ]
+      },
+      {
+        "id": "average",
+        "title": "総平均法で消費単価を求める",
+        "explain": "月初在庫と当月購入の原価・数量をそれぞれ合計し、原価合計を数量合計で割る。",
+        "rows": [
+          {
+            "id": "avg",
+            "title": "総平均法による消費単価",
+            "tokens": [
+              {
+                "fraction": [
+                  [
+                    {
+                      "label": "月初購入原価",
+                      "value": 80,
+                      "unit": "JPY",
+                      "id": "g-ext-average-avg-opening-amount"
+                    },
+                    "＋",
+                    {
+                      "label": "当月購入原価",
+                      "value": 430,
+                      "unit": "JPY",
+                      "id": "g-ext-average-avg-purchase-amount"
+                    }
+                  ],
+                  [
+                    {
+                      "label": "月初数量",
+                      "value": 20,
+                      "unit": "kg",
+                      "id": "g-ext-average-avg-opening-qty"
+                    },
+                    "＋",
+                    {
+                      "label": "当月購入数量",
+                      "value": 80,
+                      "unit": "kg",
+                      "id": "g-ext-average-avg-purchase-qty"
+                    }
+                  ]
+                ]
+              },
+              "＝",
+              {
+                "label": "消費単価",
+                "value": 5.1,
+                "unit": "JPY/kg",
+                "finalFieldId": "ext-unit",
+                "id": "g-ext-average-avg-answer"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "pc": [
+      {
+        "id": "source-account",
+        "title": "材料勘定（金額）",
+        "explain": "原本の材料勘定。借方に月初・送り状価額・副費、貸方に予定消費額・差異・実際単価による期末を記入する。下の立式を使って完成させる。差異の勘定記入額は正の金額で、最終解答の符号とは区別する。",
+        "rows": [],
+        "account": {
+          "debit": [
+            {
+              "label": "前月繰越",
+              "value": 80,
+              "unit": "JPY",
+              "id": "g-pc-source-account-debit-opening"
+            },
+            {
+              "label": "買掛金",
+              "value": 400,
+              "unit": "JPY",
+              "id": "g-pc-source-account-debit-invoice"
+            },
+            {
+              "label": "材料副費",
+              "value": 50,
+              "unit": "JPY",
+              "id": "g-pc-source-account-debit-fees"
+            },
+            {
+              "label": "借方合計",
+              "value": 530,
+              "unit": "JPY",
+              "id": "g-pc-source-account-debit-total"
+            }
+          ],
+          "credit": [
+            {
+              "label": "仕掛品",
+              "value": 468,
+              "unit": "JPY",
+              "id": "g-pc-source-account-credit-wip"
+            },
+            {
+              "label": "消費価格差異",
+              "value": 9,
+              "unit": "JPY",
+              "id": "g-pc-source-account-credit-variance"
+            },
+            {
+              "label": "次月繰越",
+              "value": 53,
+              "unit": "JPY",
+              "id": "g-pc-source-account-credit-end"
+            },
+            {
+              "label": "貸方合計",
+              "value": 530,
+              "unit": "JPY",
+              "id": "g-pc-source-account-credit-total"
+            }
+          ]
+        }
+      },
+      {
+        "id": "quantity",
+        "title": "当月の消費数量を求める",
+        "explain": "月初と当月購入の合計から月末帳簿棚卸数量を差し引く。すべて主要材料として使用する。",
+        "rows": [
+          {
+            "id": "used",
+            "title": "消費数量",
+            "tokens": [
+              {
+                "label": "月初数量",
+                "value": 20,
+                "unit": "kg",
+                "id": "g-pc-quantity-used-opening"
+              },
+              "＋",
+              {
+                "label": "当月購入数量",
+                "value": 80,
+                "unit": "kg",
+                "id": "g-pc-quantity-used-purchase"
+              },
+              "－",
+              {
+                "label": "月末帳簿数量",
+                "value": 10,
+                "unit": "kg",
+                "id": "g-pc-quantity-used-end"
+              },
+              "＝",
+              {
+                "label": "消費数量",
+                "value": 90,
+                "unit": "kg",
+                "id": "g-pc-quantity-used-used"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "account-values",
+        "title": "材料勘定の貸方を計算",
+        "explain": "仕掛品は予定消費価格、次月繰越は実際消費価格で評価する。",
+        "rows": [
+          {
+            "id": "wip",
+            "title": "仕掛品",
+            "tokens": [
+              {
+                "label": "予定消費単価",
+                "value": 5.2,
+                "unit": "JPY/kg",
+                "id": "g-pc-account-values-wip-price"
+              },
+              "×",
+              {
+                "label": "消費数量",
+                "value": 90,
+                "unit": "kg",
+                "id": "g-pc-account-values-wip-qty"
+              },
+              "＝",
+              {
+                "label": "仕掛品",
+                "value": 468,
+                "unit": "JPY",
+                "id": "g-pc-account-values-wip-amount"
+              }
+            ]
+          },
+          {
+            "id": "end",
+            "title": "次月繰越",
+            "tokens": [
+              {
+                "label": "実際消費単価",
+                "value": 5.3,
+                "unit": "JPY/kg",
+                "id": "g-pc-account-values-end-price"
+              },
+              "×",
+              {
+                "label": "期末数量",
+                "value": 10,
+                "unit": "kg",
+                "id": "g-pc-account-values-end-qty"
+              },
+              "＝",
+              {
+                "label": "次月繰越",
+                "value": 53,
+                "unit": "JPY",
+                "id": "g-pc-account-values-end-amount"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "variance",
+        "title": "材料消費価格差異を求める",
+        "explain": "問1で全副費を含めて計算した実際消費単価を用いる。予定単価から実際単価を引き、消費数量を掛ける。有利＋・不利－。問1が未解答なら問1のガイドで確認する。",
+        "rows": [
+          {
+            "id": "variance",
+            "title": "予定単価－実際単価 × 消費数量",
+            "tokens": [
+              "（",
+              {
+                "label": "予定消費単価",
+                "value": 5.2,
+                "unit": "JPY/kg",
+                "id": "g-pc-variance-variance-plan"
+              },
+              "－",
+              {
+                "label": "問1の消費単価",
+                "value": 5.3,
+                "unit": "JPY/kg",
+                "id": "g-pc-variance-variance-actual"
+              },
+              "）×",
+              {
+                "label": "消費数量",
+                "value": 90,
+                "unit": "kg",
+                "id": "g-pc-variance-variance-qty"
+              },
+              "＝",
+              {
+                "label": "材料消費価格差異",
+                "value": -9,
+                "unit": "JPY",
+                "finalFieldId": "pc-signed",
+                "id": "g-pc-variance-variance-answer"
+              }
+            ]
+          }
+        ],
+        "supplement": [
+          "原本のもう一つの算定方法（額差）：5.2 × 90 − 5.3 × 90 = −9円。勘定上は不利差異9円を貸方に記入する。"
+        ]
+      }
+    ],
+    "pf": [
+      {
+        "id": "rate",
+        "title": "年間予算から予定配賦率を求める",
+        "explain": "年間の材料副費予算をすべて集計し、年間の予算購入代価で割る。購入数量ではなく購入代価が配賦基準である。",
+        "rows": [
+          {
+            "id": "budget",
+            "title": "年間副費予算",
+            "tokens": [
+              {
+                "label": "引取運賃",
+                "value": 40,
+                "unit": "JPY",
+                "id": "g-pf-rate-budget-freight"
+              },
+              "＋",
+              {
+                "label": "保険料",
+                "value": 20,
+                "unit": "JPY",
+                "id": "g-pf-rate-budget-insurance"
+              },
+              "＋",
+              {
+                "label": "買入手数料",
+                "value": 20,
+                "unit": "JPY",
+                "id": "g-pf-rate-budget-broker"
+              },
+              "＋",
+              {
+                "label": "保管費",
+                "value": 30,
+                "unit": "JPY",
+                "id": "g-pf-rate-budget-storage"
+              },
+              "＋",
+              {
+                "label": "購入事務費",
+                "value": 10,
+                "unit": "JPY",
+                "id": "g-pf-rate-budget-admin"
+              },
+              "＋",
+              {
+                "label": "関税",
+                "value": 20,
+                "unit": "JPY",
+                "id": "g-pf-rate-budget-tariff"
+              },
+              "＝",
+              {
+                "label": "副費合計",
+                "value": 140,
+                "unit": "JPY",
+                "id": "g-pf-rate-budget-sum"
+              }
+            ]
+          },
+          {
+            "id": "rate",
+            "title": "予定配賦率",
+            "tokens": [
+              {
+                "fraction": [
+                  [
+                    {
+                      "label": "副費予算合計",
+                      "value": 140,
+                      "unit": "JPY",
+                      "id": "g-pf-rate-rate-fee"
+                    }
+                  ],
+                  [
+                    {
+                      "label": "予算購入代価",
+                      "value": 1000,
+                      "unit": "JPY",
+                      "id": "g-pf-rate-rate-base"
+                    }
+                  ]
+                ]
+              },
+              "×",
+              "100",
+              "＝",
+              {
+                "label": "予定配賦率",
+                "value": 14,
+                "unit": "%",
+                "id": "g-pf-rate-rate-rate"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "allocated",
+        "title": "当月の予定配賦額を求める",
+        "explain": "当月の実際の送り状価額に予定配賦率を掛ける。",
+        "rows": [
+          {
+            "id": "allocation",
+            "title": "当月予定配賦額",
+            "tokens": [
+              {
+                "label": "当月送り状価額",
+                "value": 400,
+                "unit": "JPY",
+                "id": "g-pf-allocated-allocation-invoice"
+              },
+              "×",
+              {
+                "label": "予定配賦率",
+                "value": 14,
+                "unit": "%",
+                "id": "g-pf-allocated-allocation-rate"
+              },
+              "＝",
+              {
+                "label": "予定配賦額",
+                "value": 56,
+                "unit": "JPY",
+                "id": "g-pf-allocated-allocation-allocated"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "variance",
+        "title": "実際発生額と比較する",
+        "explain": "当月の全材料副費を合計し、予定配賦額から実際発生額を差し引く。有利＋・不利－。",
+        "rows": [
+          {
+            "id": "actual",
+            "title": "当月副費実際発生額",
+            "tokens": [
+              {
+                "label": "引取運賃",
+                "value": 12,
+                "unit": "JPY",
+                "id": "g-pf-variance-actual-freight"
+              },
+              "＋",
+              {
+                "label": "保険料",
+                "value": 8,
+                "unit": "JPY",
+                "id": "g-pf-variance-actual-insurance"
+              },
+              "＋",
+              {
+                "label": "買入手数料",
+                "value": 6,
+                "unit": "JPY",
+                "id": "g-pf-variance-actual-broker"
+              },
+              "＋",
+              {
+                "label": "保管費",
+                "value": 12,
+                "unit": "JPY",
+                "id": "g-pf-variance-actual-storage"
+              },
+              "＋",
+              {
+                "label": "購入事務費",
+                "value": 8,
+                "unit": "JPY",
+                "id": "g-pf-variance-actual-admin"
+              },
+              "＋",
+              {
+                "label": "関税",
+                "value": 4,
+                "unit": "JPY",
+                "id": "g-pf-variance-actual-tariff"
+              },
+              "＝",
+              {
+                "label": "副費合計",
+                "value": 50,
+                "unit": "JPY",
+                "id": "g-pf-variance-actual-sum"
+              }
+            ]
+          },
+          {
+            "id": "variance",
+            "title": "材料副費配賦差異",
+            "tokens": [
+              {
+                "label": "予定配賦額",
+                "value": 56,
+                "unit": "JPY",
+                "id": "g-pf-variance-variance-allocated"
+              },
+              "－",
+              {
+                "label": "実際発生額",
+                "value": 50,
+                "unit": "JPY",
+                "id": "g-pf-variance-variance-actual"
+              },
+              "＝",
+              {
+                "label": "材料副費配賦差異",
+                "value": 6,
+                "unit": "JPY",
+                "finalFieldId": "pf-signed",
+                "id": "g-pf-variance-variance-answer"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost-wb-2-2": {
+    "act": [
+      {
+        "id": "source-account",
+        "title": "材料勘定（金額）",
+        "explain": "原本の材料勘定を完成させる。下の計算式を参照し、金額と借貸合計を手入力する。受入・払出・減耗・期末は実際価格。",
+        "rows": [],
+        "account": {
+          "debit": [
+            {
+              "label": "諸口",
+              "value": 530,
+              "unit": "JPY",
+              "id": "g-act-source-account-debit-receipt"
+            },
+            {
+              "label": "借方合計",
+              "value": 530,
+              "unit": "JPY",
+              "id": "g-act-source-account-debit-total"
+            }
+          ],
+          "credit": [
+            {
+              "label": "仕掛品",
+              "value": 318,
+              "unit": "JPY",
+              "id": "g-act-source-account-credit-direct"
+            },
+            {
+              "label": "製造間接費",
+              "value": 159,
+              "unit": "JPY",
+              "id": "g-act-source-account-credit-indirect"
+            },
+            {
+              "label": "棚卸減耗費",
+              "value": 10.6,
+              "unit": "JPY",
+              "id": "g-act-source-account-credit-loss"
+            },
+            {
+              "label": "次月繰越",
+              "value": 42.4,
+              "unit": "JPY",
+              "id": "g-act-source-account-credit-end"
+            },
+            {
+              "label": "貸方合計",
+              "value": 530,
+              "unit": "JPY",
+              "id": "g-act-source-account-credit-total"
+            }
+          ]
+        }
+      },
+      {
+        "id": "receipt",
+        "title": "当月購入を集計する",
+        "explain": "月初在庫はゼロ。受入記録の数量と原価を合計する。実際の平均単価は総平均法で求める。",
+        "rows": [
+          {
+            "id": "amount",
+            "title": "購入原価合計",
+            "tokens": [
+              {
+                "label": "2日購入原価",
+                "value": 240,
+                "unit": "JPY",
+                "id": "g-act-receipt-amount-first"
+              },
+              "＋",
+              {
+                "label": "9日購入原価",
+                "value": 290,
+                "unit": "JPY",
+                "id": "g-act-receipt-amount-second"
+              },
+              "＝",
+              {
+                "label": "実際購入原価",
+                "value": 530,
+                "unit": "JPY",
+                "id": "g-act-receipt-amount-total"
+              }
+            ]
+          },
+          {
+            "id": "quantity",
+            "title": "購入数量合計",
+            "tokens": [
+              {
+                "label": "2日購入数量",
+                "value": 40,
+                "unit": "kg",
+                "id": "g-act-receipt-quantity-first"
+              },
+              "＋",
+              {
+                "label": "9日購入数量",
+                "value": 60,
+                "unit": "kg",
+                "id": "g-act-receipt-quantity-second"
+              },
+              "＝",
+              {
+                "label": "購入数量合計",
+                "value": 100,
+                "unit": "kg",
+                "id": "g-act-receipt-quantity-total"
+              }
+            ]
+          },
+          {
+            "id": "average",
+            "title": "実際平均単価",
+            "tokens": [
+              {
+                "fraction": [
+                  [
+                    {
+                      "label": "実際購入原価",
+                      "value": 530,
+                      "unit": "JPY",
+                      "id": "g-act-receipt-average-amount"
+                    }
+                  ],
+                  [
+                    {
+                      "label": "購入数量合計",
+                      "value": 100,
+                      "unit": "kg",
+                      "id": "g-act-receipt-average-qty"
+                    }
+                  ]
+                ]
+              },
+              "＝",
+              {
+                "label": "実際平均単価",
+                "value": 5.3,
+                "unit": "JPY/kg",
+                "id": "g-act-receipt-average-avg"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lossqty",
+        "title": "帳簿棚卸数量と減耗数量を求める",
+        "explain": "継続記録法なので、購入数量から主要材料・補助材料の払出数量を控除したものが帳簿棚卸数量。その数量と実地棚卸数量の差が正常減耗である。",
+        "rows": [
+          {
+            "id": "book",
+            "title": "帳簿棚卸数量",
+            "tokens": [
+              {
+                "label": "受入数量",
+                "value": 100,
+                "unit": "kg",
+                "id": "g-act-lossqty-book-receipt"
+              },
+              "－",
+              {
+                "label": "主要材料払出",
+                "value": 60,
+                "unit": "kg",
+                "id": "g-act-lossqty-book-direct"
+              },
+              "－",
+              {
+                "label": "補助材料払出",
+                "value": 30,
+                "unit": "kg",
+                "id": "g-act-lossqty-book-indirect"
+              },
+              "＝",
+              {
+                "label": "帳簿棚卸数量",
+                "value": 10,
+                "unit": "kg",
+                "id": "g-act-lossqty-book-book"
+              }
+            ]
+          },
+          {
+            "id": "loss",
+            "title": "減耗数量",
+            "tokens": [
+              {
+                "label": "帳簿棚卸数量",
+                "value": 10,
+                "unit": "kg",
+                "id": "g-act-lossqty-loss-book"
+              },
+              "－",
+              {
+                "label": "実地棚卸数量",
+                "value": 8,
+                "unit": "kg",
+                "id": "g-act-lossqty-loss-physical"
+              },
+              "＝",
+              {
+                "label": "減耗数量",
+                "value": 2,
+                "unit": "kg",
+                "id": "g-act-lossqty-loss-loss"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ending",
+        "title": "次月繰越",
+        "explain": "実地棚卸数量に評価単価を掛ける。",
+        "rows": [
+          {
+            "id": "end",
+            "title": "次月繰越",
+            "tokens": [
+              {
+                "label": "評価単価",
+                "value": 5.3,
+                "unit": "JPY/kg",
+                "id": "g-act-ending-end-price"
+              },
+              "×",
+              {
+                "label": "実地棚卸数量",
+                "value": 8,
+                "unit": "kg",
+                "id": "g-act-ending-end-qty"
+              },
+              "＝",
+              {
+                "label": "次月繰越",
+                "value": 42.4,
+                "unit": "JPY",
+                "id": "g-act-ending-end-end"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lossvalue",
+        "title": "棚卸減耗費を求める",
+        "explain": "実際価格で材料を評価するため、減耗数量に実際の総平均単価を掛ける。",
+        "rows": [
+          {
+            "id": "loss",
+            "title": "① 棚卸減耗費",
+            "tokens": [
+              {
+                "label": "評価単価",
+                "value": 5.3,
+                "unit": "JPY/kg",
+                "id": "g-act-lossvalue-loss-price"
+              },
+              "×",
+              {
+                "label": "減耗数量",
+                "value": 2,
+                "unit": "kg",
+                "id": "g-act-lossvalue-loss-qty"
+              },
+              "＝",
+              {
+                "label": "棚卸減耗費",
+                "value": 10.6,
+                "unit": "JPY",
+                "finalFieldId": "act-loss",
+                "id": "g-act-lossvalue-loss-answer"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "direct",
+        "title": "直接材料費を求める",
+        "explain": "主要材料の払出数量だけを直接材料費として、実際の消費単価を掛ける。",
+        "rows": [
+          {
+            "id": "direct",
+            "title": "② 直接材料費",
+            "tokens": [
+              {
+                "label": "実際平均単価",
+                "value": 5.3,
+                "unit": "JPY/kg",
+                "id": "g-act-direct-direct-price"
+              },
+              "×",
+              {
+                "label": "主要材料払出",
+                "value": 60,
+                "unit": "kg",
+                "id": "g-act-direct-direct-qty"
+              },
+              "＝",
+              {
+                "label": "直接材料費",
+                "value": 318,
+                "unit": "JPY",
+                "finalFieldId": "act-direct",
+                "id": "g-act-direct-direct-answer"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "indirect",
+        "title": "製造間接費",
+        "explain": "補助材料の消費は製造間接費。",
+        "rows": [
+          {
+            "id": "indirect",
+            "title": "製造間接費",
+            "tokens": [
+              {
+                "label": "実際平均単価",
+                "value": 5.3,
+                "unit": "JPY/kg",
+                "id": "g-act-indirect-indirect-price"
+              },
+              "×",
+              {
+                "label": "補助材料払出",
+                "value": 30,
+                "unit": "kg",
+                "id": "g-act-indirect-indirect-qty"
+              },
+              "＝",
+              {
+                "label": "製造間接費",
+                "value": 159,
+                "unit": "JPY",
+                "id": "g-act-indirect-indirect-amount"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "pc": [
+      {
+        "id": "source-account",
+        "title": "材料勘定（金額）",
+        "explain": "原本の材料勘定を完成させる。下の計算式を参照し、金額と借貸合計を手入力する。受入・減耗・期末は実際価格、払出のみ予定価格。差異は貸方に記入。",
+        "rows": [],
+        "account": {
+          "debit": [
+            {
+              "label": "諸口",
+              "value": 530,
+              "unit": "JPY",
+              "id": "g-pc-source-account-debit-receipt"
+            },
+            {
+              "label": "借方合計",
+              "value": 530,
+              "unit": "JPY",
+              "id": "g-pc-source-account-debit-total"
+            }
+          ],
+          "credit": [
+            {
+              "label": "仕掛品",
+              "value": 300,
+              "unit": "JPY",
+              "id": "g-pc-source-account-credit-direct"
+            },
+            {
+              "label": "製造間接費",
+              "value": 150,
+              "unit": "JPY",
+              "id": "g-pc-source-account-credit-indirect"
+            },
+            {
+              "label": "消費価格差異",
+              "value": 27,
+              "unit": "JPY",
+              "id": "g-pc-source-account-credit-variance"
+            },
+            {
+              "label": "棚卸減耗費",
+              "value": 10.6,
+              "unit": "JPY",
+              "id": "g-pc-source-account-credit-loss"
+            },
+            {
+              "label": "次月繰越",
+              "value": 42.4,
+              "unit": "JPY",
+              "id": "g-pc-source-account-credit-end"
+            },
+            {
+              "label": "貸方合計",
+              "value": 530,
+              "unit": "JPY",
+              "id": "g-pc-source-account-credit-total"
+            }
+          ]
+        }
+      },
+      {
+        "id": "receipt",
+        "title": "当月購入を集計する",
+        "explain": "月初在庫はゼロ。受入記録の数量と原価を合計する。実際の平均単価は総平均法で求める。",
+        "rows": [
+          {
+            "id": "amount",
+            "title": "購入原価合計",
+            "tokens": [
+              {
+                "label": "2日購入原価",
+                "value": 240,
+                "unit": "JPY",
+                "id": "g-pc-receipt-amount-first"
+              },
+              "＋",
+              {
+                "label": "9日購入原価",
+                "value": 290,
+                "unit": "JPY",
+                "id": "g-pc-receipt-amount-second"
+              },
+              "＝",
+              {
+                "label": "実際購入原価",
+                "value": 530,
+                "unit": "JPY",
+                "id": "g-pc-receipt-amount-total"
+              }
+            ]
+          },
+          {
+            "id": "quantity",
+            "title": "購入数量合計",
+            "tokens": [
+              {
+                "label": "2日購入数量",
+                "value": 40,
+                "unit": "kg",
+                "id": "g-pc-receipt-quantity-first"
+              },
+              "＋",
+              {
+                "label": "9日購入数量",
+                "value": 60,
+                "unit": "kg",
+                "id": "g-pc-receipt-quantity-second"
+              },
+              "＝",
+              {
+                "label": "購入数量合計",
+                "value": 100,
+                "unit": "kg",
+                "id": "g-pc-receipt-quantity-total"
+              }
+            ]
+          },
+          {
+            "id": "average",
+            "title": "実際平均単価",
+            "tokens": [
+              {
+                "fraction": [
+                  [
+                    {
+                      "label": "実際購入原価",
+                      "value": 530,
+                      "unit": "JPY",
+                      "id": "g-pc-receipt-average-amount"
+                    }
+                  ],
+                  [
+                    {
+                      "label": "購入数量合計",
+                      "value": 100,
+                      "unit": "kg",
+                      "id": "g-pc-receipt-average-qty"
+                    }
+                  ]
+                ]
+              },
+              "＝",
+              {
+                "label": "実際平均単価",
+                "value": 5.3,
+                "unit": "JPY/kg",
+                "id": "g-pc-receipt-average-avg"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lossqty",
+        "title": "帳簿棚卸数量と減耗数量を求める",
+        "explain": "継続記録法なので、購入数量から主要材料・補助材料の払出数量を控除したものが帳簿棚卸数量。その数量と実地棚卸数量の差が正常減耗である。",
+        "rows": [
+          {
+            "id": "book",
+            "title": "帳簿棚卸数量",
+            "tokens": [
+              {
+                "label": "受入数量",
+                "value": 100,
+                "unit": "kg",
+                "id": "g-pc-lossqty-book-receipt"
+              },
+              "－",
+              {
+                "label": "主要材料払出",
+                "value": 60,
+                "unit": "kg",
+                "id": "g-pc-lossqty-book-direct"
+              },
+              "－",
+              {
+                "label": "補助材料払出",
+                "value": 30,
+                "unit": "kg",
+                "id": "g-pc-lossqty-book-indirect"
+              },
+              "＝",
+              {
+                "label": "帳簿棚卸数量",
+                "value": 10,
+                "unit": "kg",
+                "id": "g-pc-lossqty-book-book"
+              }
+            ]
+          },
+          {
+            "id": "loss",
+            "title": "減耗数量",
+            "tokens": [
+              {
+                "label": "帳簿棚卸数量",
+                "value": 10,
+                "unit": "kg",
+                "id": "g-pc-lossqty-loss-book"
+              },
+              "－",
+              {
+                "label": "実地棚卸数量",
+                "value": 8,
+                "unit": "kg",
+                "id": "g-pc-lossqty-loss-physical"
+              },
+              "＝",
+              {
+                "label": "減耗数量",
+                "value": 2,
+                "unit": "kg",
+                "id": "g-pc-lossqty-loss-loss"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lossvalue",
+        "title": "棚卸減耗費を求める",
+        "explain": "予定消費価格を使っても、材料の受入・棚卸減耗の評価は実際価格のまま。減耗数量に実際の平均単価を掛ける。",
+        "rows": [
+          {
+            "id": "loss",
+            "title": "① 棚卸減耗費",
+            "tokens": [
+              {
+                "label": "評価単価",
+                "value": 5.3,
+                "unit": "JPY/kg",
+                "id": "g-pc-lossvalue-loss-price"
+              },
+              "×",
+              {
+                "label": "減耗数量",
+                "value": 2,
+                "unit": "kg",
+                "id": "g-pc-lossvalue-loss-qty"
+              },
+              "＝",
+              {
+                "label": "棚卸減耗費",
+                "value": 10.6,
+                "unit": "JPY",
+                "finalFieldId": "pc-loss",
+                "id": "g-pc-lossvalue-loss-answer"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "issues",
+        "title": "予定消費額",
+        "explain": "主要材料・補助材料の払出には予定価格を使う。",
+        "rows": [
+          {
+            "id": "direct",
+            "title": "仕掛品",
+            "tokens": [
+              {
+                "label": "予定消費単価",
+                "value": 5,
+                "unit": "JPY/kg",
+                "id": "g-pc-issues-direct-price"
+              },
+              "×",
+              {
+                "label": "主要材料払出",
+                "value": 60,
+                "unit": "kg",
+                "id": "g-pc-issues-direct-qty"
+              },
+              "＝",
+              {
+                "label": "仕掛品",
+                "value": 300,
+                "unit": "JPY",
+                "id": "g-pc-issues-direct-amount"
+              }
+            ]
+          },
+          {
+            "id": "indirect",
+            "title": "製造間接費",
+            "tokens": [
+              {
+                "label": "予定消費単価",
+                "value": 5,
+                "unit": "JPY/kg",
+                "id": "g-pc-issues-indirect-price"
+              },
+              "×",
+              {
+                "label": "補助材料払出",
+                "value": 30,
+                "unit": "kg",
+                "id": "g-pc-issues-indirect-qty"
+              },
+              "＝",
+              {
+                "label": "製造間接費",
+                "value": 150,
+                "unit": "JPY",
+                "id": "g-pc-issues-indirect-amount"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ending",
+        "title": "次月繰越",
+        "explain": "実地棚卸数量に評価単価を掛ける。",
+        "rows": [
+          {
+            "id": "end",
+            "title": "次月繰越",
+            "tokens": [
+              {
+                "label": "評価単価",
+                "value": 5.3,
+                "unit": "JPY/kg",
+                "id": "g-pc-ending-end-price"
+              },
+              "×",
+              {
+                "label": "実地棚卸数量",
+                "value": 8,
+                "unit": "kg",
+                "id": "g-pc-ending-end-qty"
+              },
+              "＝",
+              {
+                "label": "次月繰越",
+                "value": 42.4,
+                "unit": "JPY",
+                "id": "g-pc-ending-end-end"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "variance",
+        "title": "材料消費価格差異を求める",
+        "explain": "主要材料と補助材料の消費数量を合わせる。減耗や期末在庫は消費価格差異の対象外。予定単価と実際単価の差に当月消費数量を掛ける。",
+        "rows": [
+          {
+            "id": "variance",
+            "title": "② 材料消費価格差異",
+            "tokens": [
+              "（",
+              {
+                "label": "主要材料払出",
+                "value": 60,
+                "unit": "kg",
+                "id": "g-pc-variance-variance-direct"
+              },
+              "＋",
+              {
+                "label": "補助材料払出",
+                "value": 30,
+                "unit": "kg",
+                "id": "g-pc-variance-variance-indirect"
+              },
+              "）×（",
+              {
+                "label": "予定消費単価",
+                "value": 5,
+                "unit": "JPY/kg",
+                "id": "g-pc-variance-variance-plan"
+              },
+              "－",
+              {
+                "label": "実際平均単価",
+                "value": 5.3,
+                "unit": "JPY/kg",
+                "id": "g-pc-variance-variance-actual"
+              },
+              "）",
+              "＝",
+              {
+                "label": "材料消費価格差異",
+                "value": -27,
+                "unit": "JPY",
+                "finalFieldId": "pc-signed",
+                "id": "g-pc-variance-variance-answer"
+              }
+            ]
+          }
+        ],
+        "supplement": [
+          "差異は消費時に把握する。購入時は実際価格で材料に受け入れる。"
+        ]
+      }
+    ],
+    "pr": [
+      {
+        "id": "source-account",
+        "title": "材料勘定（金額）",
+        "explain": "原本の材料勘定を完成させる。下の計算式を参照し、金額と借貸合計を手入力する。受入・払出・減耗・期末は予定受入価格。受入差異は材料勘定の外で把握。",
+        "rows": [],
+        "account": {
+          "debit": [
+            {
+              "label": "諸口",
+              "value": 500,
+              "unit": "JPY",
+              "id": "g-pr-source-account-debit-receipt"
+            },
+            {
+              "label": "借方合計",
+              "value": 500,
+              "unit": "JPY",
+              "id": "g-pr-source-account-debit-total"
+            }
+          ],
+          "credit": [
+            {
+              "label": "仕掛品",
+              "value": 300,
+              "unit": "JPY",
+              "id": "g-pr-source-account-credit-direct"
+            },
+            {
+              "label": "製造間接費",
+              "value": 150,
+              "unit": "JPY",
+              "id": "g-pr-source-account-credit-indirect"
+            },
+            {
+              "label": "棚卸減耗費",
+              "value": 10,
+              "unit": "JPY",
+              "id": "g-pr-source-account-credit-loss"
+            },
+            {
+              "label": "次月繰越",
+              "value": 40,
+              "unit": "JPY",
+              "id": "g-pr-source-account-credit-end"
+            },
+            {
+              "label": "貸方合計",
+              "value": 500,
+              "unit": "JPY",
+              "id": "g-pr-source-account-credit-total"
+            }
+          ]
+        }
+      },
+      {
+        "id": "receipt",
+        "title": "当月購入を集計する",
+        "explain": "月初在庫はゼロ。受入記録の数量と原価を合計する。予定受入価格を用いる場合、実際購入原価は受入差異の算定に用いる。",
+        "rows": [
+          {
+            "id": "amount",
+            "title": "購入原価合計",
+            "tokens": [
+              {
+                "label": "2日購入原価",
+                "value": 240,
+                "unit": "JPY",
+                "id": "g-pr-receipt-amount-first"
+              },
+              "＋",
+              {
+                "label": "9日購入原価",
+                "value": 290,
+                "unit": "JPY",
+                "id": "g-pr-receipt-amount-second"
+              },
+              "＝",
+              {
+                "label": "実際購入原価",
+                "value": 530,
+                "unit": "JPY",
+                "id": "g-pr-receipt-amount-total"
+              }
+            ]
+          },
+          {
+            "id": "quantity",
+            "title": "購入数量合計",
+            "tokens": [
+              {
+                "label": "2日購入数量",
+                "value": 40,
+                "unit": "kg",
+                "id": "g-pr-receipt-quantity-first"
+              },
+              "＋",
+              {
+                "label": "9日購入数量",
+                "value": 60,
+                "unit": "kg",
+                "id": "g-pr-receipt-quantity-second"
+              },
+              "＝",
+              {
+                "label": "購入数量合計",
+                "value": 100,
+                "unit": "kg",
+                "id": "g-pr-receipt-quantity-total"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lossqty",
+        "title": "帳簿棚卸数量と減耗数量を求める",
+        "explain": "継続記録法なので、購入数量から主要材料・補助材料の払出数量を控除したものが帳簿棚卸数量。その数量と実地棚卸数量の差が正常減耗である。",
+        "rows": [
+          {
+            "id": "book",
+            "title": "帳簿棚卸数量",
+            "tokens": [
+              {
+                "label": "受入数量",
+                "value": 100,
+                "unit": "kg",
+                "id": "g-pr-lossqty-book-receipt"
+              },
+              "－",
+              {
+                "label": "主要材料払出",
+                "value": 60,
+                "unit": "kg",
+                "id": "g-pr-lossqty-book-direct"
+              },
+              "－",
+              {
+                "label": "補助材料払出",
+                "value": 30,
+                "unit": "kg",
+                "id": "g-pr-lossqty-book-indirect"
+              },
+              "＝",
+              {
+                "label": "帳簿棚卸数量",
+                "value": 10,
+                "unit": "kg",
+                "id": "g-pr-lossqty-book-book"
+              }
+            ]
+          },
+          {
+            "id": "loss",
+            "title": "減耗数量",
+            "tokens": [
+              {
+                "label": "帳簿棚卸数量",
+                "value": 10,
+                "unit": "kg",
+                "id": "g-pr-lossqty-loss-book"
+              },
+              "－",
+              {
+                "label": "実地棚卸数量",
+                "value": 8,
+                "unit": "kg",
+                "id": "g-pr-lossqty-loss-physical"
+              },
+              "＝",
+              {
+                "label": "減耗数量",
+                "value": 2,
+                "unit": "kg",
+                "id": "g-pr-lossqty-loss-loss"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lossvalue",
+        "title": "棚卸減耗費を求める",
+        "explain": "予定受入価格は購入時から材料の評価単価となる。棚卸減耗も予定受入価格で計算する。",
+        "rows": [
+          {
+            "id": "loss",
+            "title": "① 棚卸減耗費",
+            "tokens": [
+              {
+                "label": "評価単価",
+                "value": 5,
+                "unit": "JPY/kg",
+                "id": "g-pr-lossvalue-loss-price"
+              },
+              "×",
+              {
+                "label": "減耗数量",
+                "value": 2,
+                "unit": "kg",
+                "id": "g-pr-lossvalue-loss-qty"
+              },
+              "＝",
+              {
+                "label": "棚卸減耗費",
+                "value": 10,
+                "unit": "JPY",
+                "finalFieldId": "pr-loss",
+                "id": "g-pr-lossvalue-loss-answer"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ending",
+        "title": "次月繰越",
+        "explain": "実地棚卸数量に評価単価を掛ける。",
+        "rows": [
+          {
+            "id": "end",
+            "title": "次月繰越",
+            "tokens": [
+              {
+                "label": "評価単価",
+                "value": 5,
+                "unit": "JPY/kg",
+                "id": "g-pr-ending-end-price"
+              },
+              "×",
+              {
+                "label": "実地棚卸数量",
+                "value": 8,
+                "unit": "kg",
+                "id": "g-pr-ending-end-qty"
+              },
+              "＝",
+              {
+                "label": "次月繰越",
+                "value": 40,
+                "unit": "JPY",
+                "id": "g-pr-ending-end-end"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "issues",
+        "title": "材料勘定の予定額",
+        "explain": "材料への受入額および両払出額は予定受入価格を使う。",
+        "rows": [
+          {
+            "id": "receive",
+            "title": "諸口",
+            "tokens": [
+              {
+                "label": "予定受入単価",
+                "value": 5,
+                "unit": "JPY/kg",
+                "id": "g-pr-issues-receive-price"
+              },
+              "×",
+              {
+                "label": "購入数量",
+                "value": 100,
+                "unit": "kg",
+                "id": "g-pr-issues-receive-qty"
+              },
+              "＝",
+              {
+                "label": "予定受入額",
+                "value": 500,
+                "unit": "JPY",
+                "id": "g-pr-issues-receive-amount"
+              }
+            ]
+          },
+          {
+            "id": "direct",
+            "title": "仕掛品",
+            "tokens": [
+              {
+                "label": "予定受入単価",
+                "value": 5,
+                "unit": "JPY/kg",
+                "id": "g-pr-issues-direct-price"
+              },
+              "×",
+              {
+                "label": "主要材料払出",
+                "value": 60,
+                "unit": "kg",
+                "id": "g-pr-issues-direct-qty"
+              },
+              "＝",
+              {
+                "label": "仕掛品",
+                "value": 300,
+                "unit": "JPY",
+                "id": "g-pr-issues-direct-amount"
+              }
+            ]
+          },
+          {
+            "id": "indirect",
+            "title": "製造間接費",
+            "tokens": [
+              {
+                "label": "予定受入単価",
+                "value": 5,
+                "unit": "JPY/kg",
+                "id": "g-pr-issues-indirect-price"
+              },
+              "×",
+              {
+                "label": "補助材料払出",
+                "value": 30,
+                "unit": "kg",
+                "id": "g-pr-issues-indirect-qty"
+              },
+              "＝",
+              {
+                "label": "製造間接費",
+                "value": 150,
+                "unit": "JPY",
+                "id": "g-pr-issues-indirect-amount"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "variance",
+        "title": "材料受入価格差異を求める",
+        "explain": "受入価格差異は購入時点の差異。予定受入額は購入数量に予定受入単価を掛け、実際購入原価との差を求める。",
+        "rows": [
+          {
+            "id": "variance",
+            "title": "② 材料受入価格差異",
+            "tokens": [
+              {
+                "label": "予定受入単価",
+                "value": 5,
+                "unit": "JPY/kg",
+                "id": "g-pr-variance-variance-price"
+              },
+              "×（",
+              {
+                "label": "2日購入数量",
+                "value": 40,
+                "unit": "kg",
+                "id": "g-pr-variance-variance-first"
+              },
+              "＋",
+              {
+                "label": "9日購入数量",
+                "value": 60,
+                "unit": "kg",
+                "id": "g-pr-variance-variance-second"
+              },
+              "）－",
+              {
+                "label": "実際購入原価",
+                "value": 530,
+                "unit": "JPY",
+                "id": "g-pr-variance-variance-actual"
+              },
+              "＝",
+              {
+                "label": "材料受入価格差異",
+                "value": -30,
+                "unit": "JPY",
+                "finalFieldId": "pr-signed",
+                "id": "g-pr-variance-variance-answer"
+              }
+            ]
+          }
+        ],
+        "supplement": [
+          "受入差異は購入時に把握する。予定受入額500円と実際額530円の差額は材料勘定に含めない。"
+        ]
+      }
+    ]
+  },
+  "cost-wb-2-3": {
+    "purchase": [
+      {
+        "id": "x",
+        "title": "材料Xの購入原価を求める",
+        "explain": "材料副費は値引・割戻を控除する前の送り状価額を基準に予定配賦する。値引と割戻は購入原価を減額する。 副費率4%を含む係数は1＋0.04。原本と同じく送り状価額にこの係数を掛ける。",
+        "rows": [
+          {
+            "id": "cost",
+            "title": "① Xの購入原価",
+            "tokens": [
+              {
+                "label": "X送り状価額",
+                "value": 500,
+                "unit": "JPY",
+                "id": "g-purchase-x-cost-invoice"
+              },
+              "×",
+              {
+                "label": "副費込み係数",
+                "value": 1.04,
+                "unit": "",
+                "id": "g-purchase-x-cost-factor"
+              },
+              "－",
+              {
+                "label": "X値引",
+                "value": 6,
+                "unit": "JPY",
+                "id": "g-purchase-x-cost-discount"
+              },
+              "－",
+              {
+                "label": "X割戻",
+                "value": 4,
+                "unit": "JPY",
+                "id": "g-purchase-x-cost-rebate"
+              },
+              "＝",
+              {
+                "label": "X購入原価",
+                "value": 510,
+                "unit": "JPY",
+                "finalFieldId": "xc",
+                "id": "g-purchase-x-cost-answer"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "y",
+        "title": "材料Yの購入原価を求める",
+        "explain": "仕入割引は原価計算外の財務収益として扱い、購入原価から控除しない。値引・割戻との違いに注意する。 副費率4%を含む係数は1＋0.04。原本と同じく送り状価額にこの係数を掛ける。",
+        "rows": [
+          {
+            "id": "cost",
+            "title": "② Yの購入原価",
+            "tokens": [
+              {
+                "label": "Y送り状価額",
+                "value": 400,
+                "unit": "JPY",
+                "id": "g-purchase-y-cost-invoice"
+              },
+              "×",
+              {
+                "label": "副費込み係数",
+                "value": 1.04,
+                "unit": "",
+                "id": "g-purchase-y-cost-factor"
+              },
+              "＝",
+              {
+                "label": "Y購入原価",
+                "value": 416,
+                "unit": "JPY",
+                "finalFieldId": "yc",
+                "id": "g-purchase-y-cost-answer"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "loss": [
+      {
+        "id": "price",
+        "title": "FIFOで減耗分の評価単価を確認する",
+        "explain": "先入先出法では月初在庫から先に払い出す。当月払出数量は月初数量より多いため、残っている材料は当月購入分。問1の材料X購入原価を用いて当月単価を求める。",
+        "rows": [
+          {
+            "id": "price",
+            "title": "当月購入単価",
+            "tokens": [
+              {
+                "fraction": [
+                  [
+                    {
+                      "label": "問1のX購入原価",
+                      "value": 510,
+                      "unit": "JPY",
+                      "id": "g-loss-price-price-cost"
+                    }
+                  ],
+                  [
+                    {
+                      "label": "X購入数量",
+                      "value": 100,
+                      "unit": "kg",
+                      "id": "g-loss-price-price-qty"
+                    }
+                  ]
+                ]
+              },
+              "＝",
+              {
+                "label": "当月購入単価",
+                "value": 5.1,
+                "unit": "JPY/kg",
+                "id": "g-loss-price-price-price"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "qty",
+        "title": "正常減耗と異常減耗の数量を分ける",
+        "explain": "帳簿棚卸と実地棚卸の差が減耗数量。正常範囲の上限は当月購入数量に指定割合を掛けた数量で、超過分が異常減耗となる。この問題では減耗数量が上限を超えている。Yは棚卸計算法なので減耗だけの数量は識別できない。",
+        "rows": [
+          {
+            "id": "normal",
+            "title": "正常減耗数量（上限）",
+            "tokens": [
+              {
+                "label": "X購入数量",
+                "value": 100,
+                "unit": "kg",
+                "id": "g-loss-qty-normal-receipt"
+              },
+              "×",
+              {
+                "label": "正常減耗上限率",
+                "value": 10,
+                "unit": "%",
+                "id": "g-loss-qty-normal-rate"
+              },
+              "＝",
+              {
+                "label": "正常減耗数量",
+                "value": 10,
+                "unit": "kg",
+                "id": "g-loss-qty-normal-normal"
+              }
+            ]
+          },
+          {
+            "id": "abnormal",
+            "title": "異常減耗数量",
+            "tokens": [
+              {
+                "label": "帳簿棚卸数量",
+                "value": 30,
+                "unit": "kg",
+                "id": "g-loss-qty-abnormal-book"
+              },
+              "－",
+              {
+                "label": "実地棚卸数量",
+                "value": 16,
+                "unit": "kg",
+                "id": "g-loss-qty-abnormal-physical"
+              },
+              "－",
+              {
+                "label": "正常減耗数量",
+                "value": 10,
+                "unit": "kg",
+                "id": "g-loss-qty-abnormal-normal"
+              },
+              "＝",
+              {
+                "label": "異常減耗数量",
+                "value": 4,
+                "unit": "kg",
+                "id": "g-loss-qty-abnormal-abnormal"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "amount",
+        "title": "正常・異常減耗費を求める",
+        "explain": "各減耗数量に当月購入単価を掛ける。正常減耗費は原価、異常減耗費は非原価項目として営業外損益に計上する。",
+        "rows": [
+          {
+            "id": "normal",
+            "title": "① 正常棚卸減耗費",
+            "tokens": [
+              {
+                "label": "当月購入単価",
+                "value": 5.1,
+                "unit": "JPY/kg",
+                "id": "g-loss-amount-normal-price"
+              },
+              "×",
+              {
+                "label": "正常減耗数量",
+                "value": 10,
+                "unit": "kg",
+                "id": "g-loss-amount-normal-qty"
+              },
+              "＝",
+              {
+                "label": "正常棚卸減耗費",
+                "value": 51,
+                "unit": "JPY",
+                "finalFieldId": "xnormal",
+                "id": "g-loss-amount-normal-answer"
+              }
+            ]
+          },
+          {
+            "id": "abnormal",
+            "title": "② 異常棚卸減耗費",
+            "tokens": [
+              {
+                "label": "当月購入単価",
+                "value": 5.1,
+                "unit": "JPY/kg",
+                "id": "g-loss-amount-abnormal-price"
+              },
+              "×",
+              {
+                "label": "異常減耗数量",
+                "value": 4,
+                "unit": "kg",
+                "id": "g-loss-amount-abnormal-qty"
+              },
+              "＝",
+              {
+                "label": "異常棚卸減耗費",
+                "value": 20.4,
+                "unit": "JPY",
+                "finalFieldId": "xabnormal",
+                "id": "g-loss-amount-abnormal-answer"
+              }
+            ]
+          }
+        ]
+      }
+    ]
   }
 }
 ;</script><script>"use strict";
@@ -7879,6 +9982,53 @@ const CostCore=(()=>{
 })();
 if(typeof module!=='undefined')module.exports=CostCore;
 </script><script>"use strict";
+// AI note serialization: only locally reconstructed allowlisted HTML is ever rendered.
+const NoteRich=(()=>{
+ const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const tags=new Set('p div br h1 h2 h3 h4 h5 h6 strong b em i u s del mark span blockquote ul ol li table thead tbody tfoot tr th td pre code hr sub sup'.split(' '));
+ const drop=new Set('script style iframe object embed svg math template noscript head title meta link img video audio source button input textarea select form canvas'.split(' '));
+ function color(v){v=String(v).trim().toLowerCase();return /^(#[0-9a-f]{3,4}|#[0-9a-f]{6}|#[0-9a-f]{8}|(?:rgb|rgba)\(\s*\d{1,3}%?\s*,\s*\d{1,3}%?\s*,\s*\d{1,3}%?(?:\s*,\s*(?:0|1|0?\.\d+))?\s*\)|black|white|red|blue|green|yellow|orange|purple|gray|grey|navy|teal|maroon|lime|aqua|transparent)$/.test(v)?v:''}
+ function size(v){v=String(v).trim().toLowerCase();let m=v.match(/^(\d+(?:\.\d+)?)(px|pt|em|rem|%)$/);if(m){let n=+m[1],px=n*({px:1,pt:4/3,em:16,rem:16,'%':.16}[m[2]]);return px>=10&&px<=42?Math.round(px*10)/10+'px':''}return ({'xx-small':'10px','x-small':'12px',small:'14px',medium:'16px',large:'20px','x-large':'24px','xx-large':'32px','xxx-large':'40px'})[v]||''}
+ function safeStyle(src){let out={};for(const item of String(src||'').split(';')){let i=item.indexOf(':');if(i<0)continue;let k=item.slice(0,i).trim().toLowerCase(),v=item.slice(i+1).trim().toLowerCase(),a='';
+   if(k==='color'||k==='background-color')a=color(v);
+   else if(k==='font-size')a=size(v);
+   else if(k==='font-weight'&&/^(normal|bold|[1-9]00)$/.test(v))a=v;
+   else if(k==='font-style'&&/^(normal|italic|oblique)$/.test(v))a=v;
+   else if((k==='text-decoration'||k==='text-decoration-line')&&/^(none|underline|line-through|underline line-through|line-through underline)$/.test(v))a=v;
+   else if(k==='text-align'&&/^(left|right|center|justify)$/.test(v))a=v;
+   if(a)out[k]=a;
+ }return Object.entries(out).map(([k,v])=>k+':'+v).join(';')}
+ function cleanHTML(html){let tpl=document.createElement('template');if(!tpl.content)return esc(html);tpl.innerHTML=String(html??'');let root=document.createElement('div');
+  function copy(node,parent){if(node.nodeType===3){parent.append(document.createTextNode(node.nodeValue));return}if(node.nodeType!==1)return;let tag=node.localName.toLowerCase();if(drop.has(tag)||node.namespaceURI!=='http://www.w3.org/1999/xhtml')return;
+   if(!tags.has(tag)&&tag!=='font'){for(const c of node.childNodes)copy(c,parent);return}
+   let e=document.createElement(tag==='font'?'span':tag),style=safeStyle(node.getAttribute('style'));
+   if(tag==='font'){let c=color(node.getAttribute('color')||''),sz=({'1':'10px','2':'13px','3':'16px','4':'18px','5':'24px','6':'32px','7':'40px'})[node.getAttribute('size')];style=[style,c?'color:'+c:'',sz?'font-size:'+sz:''].filter(Boolean).join(';')}
+   if(style)e.setAttribute('style',style);
+   if(tag==='td'||tag==='th'){for(const k of ['rowspan','colspan']){let a=node.getAttribute(k);if(a&&/^\d{1,2}$/.test(a)&&+a>=1&&+a<=20)e.setAttribute(k,a)}}
+   for(const c of node.childNodes)copy(c,e);parent.append(e)
+  }
+  for(const n of tpl.content.childNodes)copy(n,root);return root.innerHTML
+ }
+ function inline(src){let s=esc(src);s=s.replace(/\x60([^\x60]+)\x60/g,'<code>$1</code>').replace(/\*\*([^*]+)\*\*|__([^_]+)__/g,(_,a,b)=>'<strong>'+(a||b)+'</strong>').replace(/~~([^~]+)~~/g,'<del>$1</del>').replace(/(^|[^*])\*([^*\n]+)\*/g,'$1<em>$2</em>').replace(/\[([^\]]+)\]\(([^)]+)\)/g,'$1');return s}
+ const cells=s=>s.trim().replace(/^\|/,'').replace(/\|$/,'').split('|').map(x=>x.trim());
+ function markdown(text){const lines=String(text??'').replace(/\r\n?/g,'\n').split('\n');let out=[],i=0;
+  while(i<lines.length){let l=lines[i];if(!l.trim()){i++;continue}
+   if(/^\s*\x60{3}/.test(l)){let x=[];i++;while(i<lines.length&&!/^\s*\x60{3}/.test(lines[i]))x.push(lines[i++]);if(i<lines.length)i++;out.push('<pre><code>'+esc(x.join('\n'))+'</code></pre>');continue}
+   let h=l.match(/^\s{0,3}(#{1,6})\s+(.+)$/);if(h){out.push('<h'+h[1].length+'>'+inline(h[2])+'</h'+h[1].length+'>');i++;continue}
+   if(/^\s*(?:---+|\*\*\*+)\s*$/.test(l)){out.push('<hr>');i++;continue}
+   if(l.includes('|')&&i+1<lines.length&&cells(lines[i+1]).every(x=>/^:?-{3,}:?$/.test(x))){let head=cells(l),rows=[];i+=2;while(i<lines.length&&lines[i].includes('|')&&lines[i].trim()){rows.push(cells(lines[i++]));}out.push('<table><thead><tr>'+head.map(x=>'<th>'+inline(x)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(x=>'<td>'+inline(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table>');continue}
+   let m=l.match(/^\s*([-+*]|\d+\.)\s+(.+)$/);if(m){let ordered=/\d/.test(m[1]),tag=ordered?'ol':'ul',rows=[];while(i<lines.length){let a=lines[i].match(/^\s*([-+*]|\d+\.)\s+(.+)$/);if(!a||/\d/.test(a[1])!==ordered)break;rows.push('<li>'+inline(a[2])+'</li>');i++}out.push('<'+tag+'>'+rows.join('')+'</'+tag+'>');continue}
+   if(/^\s*>\s?/.test(l)){let a=[];while(i<lines.length&&/^\s*>\s?/.test(lines[i]))a.push(inline(lines[i++].replace(/^\s*>\s?/,'')));out.push('<blockquote>'+a.join('<br>')+'</blockquote>');continue}
+   out.push('<p>'+inline(l)+'</p>');i++;
+  }return out.join('')
+ }
+ function plain(html){let tpl=document.createElement('template');if(!tpl.content)return String(html).replace(/<[^>]*>/g,'');tpl.innerHTML=cleanHTML(html);let parts=[];function walk(n){if(n.nodeType===3){parts.push(n.nodeValue);return}if(n.nodeType!==1)return;let t=n.localName;if(t==='br'){parts.push('\n');return}if(/^(p|div|h[1-6]|li|blockquote|tr|pre)$/.test(t))parts.push('\n');for(const c of n.childNodes)walk(c);if(t==='td'||t==='th')parts.push('\t');else if(/^(p|div|h[1-6]|li|blockquote|tr|pre)$/.test(t))parts.push('\n')}for(const n of tpl.content.childNodes)walk(n);return parts.join('').replace(/\n{3,}/g,'\n\n').trim()}
+ function noteHTML(n){return typeof n.richHtml==='string'?cleanHTML(n.richHtml):markdown(n.body||'')}
+ function matches(n,query){let terms=String(query).normalize('NFKC').toLocaleLowerCase().trim().split(/\s+/).filter(Boolean);if(n.deletedAt)return false;let all=[n.title,n.source,n.body].join('\n').normalize('NFKC').toLocaleLowerCase();return terms.every(t=>all.includes(t))}
+ return {esc,color,size,safeStyle,cleanHTML,markdown,plain,noteHTML,matches}
+})();
+if(typeof module!=='undefined')module.exports=NoteRich;
+</script><script>"use strict";
 (() => {
 const C=CostCore,$=id=>document.getElementById(id),el=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!==undefined)e.textContent=String(txt);return e};
 const unit=u=>({JPY:'円','JPY/kg':'円/kg',kg:'kg',percentPoint:'%',ratio:'比率',none:'',item:'個'}[u]||u);
@@ -7900,7 +10050,7 @@ function draft(){let d=state.drafts[q.id];if(!d||d.revision!==q.revision){if(d)t
 function list(){return state.settings.mode==='fixture'?[BUILTIN_FIXTURE,...state.packs.filter(p=>p.kind==='fixture')].flatMap(p=>p.questions.map(q=>({q,p}))):normalPairs().filter(({q})=>{let f=state.settings.studyFilter||'all',m=state.study?.[q.id];return f==='all'||(f==='star'&&m?.stars>0)||(f==='bookmark'&&m?.bookmark)||(f==='review'&&m?.review&&m.review<=new Date().toLocaleDateString('sv-SE'))||(['A','B'].includes(f)&&(q.source?.materialImportance===f||q.steps.some(s=>s.materialImportance===f)))})}
 function message(id,text){let e=$(id);e.hidden=!text;e.textContent=text||''}
 function choiceList(){if(!list().length)state.settings.mode=normalPairs().length>0?'normal':'fixture';let pairs=list();$('qselect').replaceChildren(...pairs.map(({q,p})=>{let o=el('option','', (p.kind==='fixture'?'［検証］':'問題 '+q.source?.problemNumber+'　')+(CH02_PRESENTATION[q.id]?.title||q.title));o.value=q.id;return o}));$('catalogNote').textContent=state.settings.mode==='fixture'?'検証用モード：この問題は教材演習・学習進捗の対象外です。通常演習には含まれません。':'教材演習：収録済み問題を自動表示。手動取り込み不要。';$('catalogNote').className=state.settings.mode==='fixture'?'notice':'msg';$('fixtureMode').textContent=state.settings.mode==='fixture'?'教材演習に戻る':'検証用を表示';let item=pairs.find(x=>x.q.id===state.settings.selected)||pairs[0];if(!item){$('catalogNote').textContent='該当問題なし。絞り込みを変更してください。';$('exercise').hidden=true;return}$('exercise').hidden=false;load(item)}
-function load(item){if(q)save();q=item.q;pack=item.p;state.settings.selected=q.id;$('qselect').value=q.id;stepIndex=Math.max(0,Math.min(q.steps.length-1,Number(state.settings.steps[q.id])||0));selectedField=null;gradeResult={};canExplain=false;$('explainBtn').disabled=false;$('explanation').hidden=true;message('gradeMsg','');message('hintMsg','');$('qtitle').textContent=presentation()?.title||q.title;$('sourceTag').textContent=pack.kind==='fixture'?'検証用・教材外':'問題 '+q.source?.problemNumber+' · 個人用';$('sourceTag').className='flag '+(pack.kind==='fixture'?'fixture':'');$('prompt').textContent=presentation()?.prompt||q.prompt;$('materialDetails').open=true;renderMaterials();$('memo').value=draft().scratch||'';renderStep();renderAttempts();renderStudy();renderAI();updateCalc();save()}
+function load(item){if(q)save();q=item.q;pack=item.p;state.settings.selected=q.id;$('qselect').value=q.id;stepIndex=Math.max(0,Math.min(q.steps.length-1,Number(state.settings.steps[q.id])||0));selectedField=null;gradeResult={};canExplain=false;$('explainBtn').disabled=false;$('explanation').hidden=true;message('gradeMsg','');message('hintMsg','');$('qtitle').textContent=presentation()?.title||q.title;$('sourceTag').textContent=pack.kind==='fixture'?'検証用・教材外':'問題 '+q.source?.problemNumber+' · 個人用';$('sourceTag').className='flag '+(pack.kind==='fixture'?'fixture':'');$('prompt').textContent=presentation()?.prompt||q.prompt;$('materialDetails').open=true;renderMaterials();$('memo').value=learningDraft().scratch||'';renderStep();renderAttempts();renderStudy();renderAI();updateCalc();save()}
 function renderMaterialList(root,items){root.replaceChildren();for(const m of items){const part=el('div');part.append(el('h3','',m.title||''));if(m.format==='table'&&Array.isArray(m.columns)&&Array.isArray(m.rows)){let t=el('table','material-table'),h=el('tr');for(const c of m.columns)h.append(el('th','',c));t.append(h);for(const r of m.rows){let tr=el('tr');for(const c of r)tr.append(el('td','',c));t.append(tr)}part.append(t)}else part.append(el('p','',m.content||m.text||''));root.append(part)}if(!root.children.length)root.append(el('p','muted','上の問題文が資料です。'))}
 function renderMaterials(){renderMaterialList($('materials'),presentation()?.materials||q.materials||[])}
 function getF(id){return q.fields.find(f=>f.id===id)}
@@ -7922,42 +10072,120 @@ function manualTotals(d){let checks=(q.grading.consistencyChecks||[]).filter(c=>
 function finalSection(st){let ids=finalIds(st);if(!ids.length)return null;let outer=el('section','final-section');outer.append(el('h2','','② 最終解答（提出欄）'),el('p','muted','教材で問われている答えを入力してください。下書きからの自動転記はありません。'));for(const id of ids){let f=getF(id),row=el('div','table-row');row.append(el('span','final-label',(ids.length>1?(ids.indexOf(id)===0?'① ':'② '):'')+f.label.replace('最終解答：','')),makeCell({fieldId:id,role:'input'},'',true));outer.append(row)}return outer}
 function renderWorkTable(w){let d=el('section','diagram');d.append(el('div','diagram-title',w.title),hintControl(w.title,w.fields.map(x=>fieldHint(getF(typeof x==='string'?x:x.id))).join(' ／ '),'work-table-'+w.title));for(const x of w.fields){let id=typeof x==='string'?x:x.id,f=getF(id),row=el('div','table-row');row.append(el('span','',f.label.replace('最終解答：','')+(x.prior?'（前問の提出値）':'')),makeCell({fieldId:id,role:x.prior?'prior':'input'}));d.append(row)}return d}
 function activeIds(st){let v=stepView(st);if(!v)return st.fieldIds;return [...new Set([...finalIds(st),...v.works.flatMap(w=>w.fields.filter(x=>typeof x==='string').map(x=>x)),...v.boxes.flatMap(id=>q.diagrams.find(d=>d.id===id).placements.filter(p=>p.role==='input').map(p=>p.fieldId))])]}
+// Guided learning is an independent worksheet; no answer is copied to the ordinary draft.
+function guideAvailable(){return !!(q&&BUILTIN_WORKBOOK.questions.some(b=>b.id===q.id&&b.revision===q.revision)&&CH02_GUIDE[q.id]&&CH02_GUIDE[q.id][q.steps[stepIndex].id])}
+function guideMode(){return state.settings.answerMode==='guide'&&guideAvailable()}
+function guideDraft(){state.guideDrafts??={};let d=state.guideDrafts[q.id];if(!d||d.revision!==q.revision){if(d){state.guideArchive??=[];state.guideArchive.push(d)}d=state.guideDrafts[q.id]={questionId:q.id,revision:q.revision,guideVersion:'0.1.9',values:{},marks:{},hintsUsed:[],scratch:'',startedAt:new Date().toISOString(),updatedAt:new Date().toISOString()}}if(d.guideVersion!=='0.1.9'){d.previousGuideVersion=d.guideVersion;d.guideVersion='0.1.9'}return d}
+function learningDraft(){return guideMode()?guideDraft():draft()}
+function guideCards(st=q.steps[stepIndex]){return CH02_GUIDE[q.id]?.[st.id]||[]}
+function guideSlots(tokens){return tokens.flatMap(t=>typeof t==='string'?[]:t.fraction?t.fraction.flatMap(guideSlots):[t])}
+function cardFields(card){return [...(card.account?[...card.account.debit,...card.account.credit]:[]),...card.rows.flatMap(r=>guideSlots(r.tokens))]}
+function guideFields(st=q.steps[stepIndex]){return guideCards(st).flatMap(cardFields)}
+function guideTarget(id){return guideFields().find(f=>f.id===id)}
+function guideVerdict(f,raw){return C.verdict({type:f.unit==='%'?'percent':'number',unit:f.unit==='%'?'percentPoint':f.unit,answer:{value:f.value,absoluteTolerance:1e-9}},raw)}
+function updateGuideProgress(){let fields=guideFields(),values=guideDraft().values,filled=fields.filter(f=>String(values[f.id]??'').trim()!=='').length;$('guideProgress').textContent='この小問：'+filled+' / '+fields.length+' 欄入力済み'}
+function guideMark(input,mark,id){for(const x of ['correct','wrong','blank','invalid']){input.classList.remove(x);mark.classList.remove(x)}let v=guideDraft().marks[id];mark.textContent=v?{correct:'○',wrong:'×',blank:'未入力',invalid:'形式'}[v]:'';if(v){input.classList.add(v);mark.classList.add(v)}}
+function setGuideValue(id,val){if(!guideMode()||!guideTarget(id))return;let d=guideDraft();d.values[id]=val;delete d.marks[id];d.updatedAt=new Date().toISOString();for(const x of document.querySelectorAll('[data-guide]'))if(x.dataset.guide===id){if(x.value!==val)x.value=val;guideMark(x,x.nextElementSibling,id)}message('gradeMsg','');$('explanation').hidden=true;updateGuideProgress();schedule()}
+function guideSlot(f){let wrap=el('div','guide-slot'+(f.finalFieldId?' guide-final-slot':''));wrap.append(el('label','guide-label',f.label+(f.finalFieldId?'（最終解答）':'')));let row=el('div','guide-value'),input=el('input','field guide-input');input.type='text';input.inputMode='decimal';input.autocomplete='off';input.spellcheck=false;input.placeholder='?';input.id=f.id;input.dataset.guide=f.id;input.value=guideDraft().values[f.id]??'';input.setAttribute('aria-label',f.label+' '+unit(f.unit));wrap.children[0].htmlFor=f.id;let mark=el('span','guide-mark');row.append(input,mark,el('span','guide-unit',unit(f.unit)));wrap.append(row);guideMark(input,mark,f.id);input.addEventListener('focus',()=>{selectedField=f.id;updateCalc()});input.addEventListener('input',()=>setGuideValue(f.id,input.value));return wrap}
+function formulaTokens(tokens){let line=el('div','guide-formula');let pending=[];for(const t of tokens){if(typeof t==='string'){pending.push(el('span','guide-symbol',t));continue}let group=el('div','guide-term');group.append(...pending);pending=[];if(t.fraction){let f=el('div','guide-fraction'),num=el('div','guide-numerator'),den=el('div','guide-denominator');num.append(formulaTokens(t.fraction[0]));den.append(formulaTokens(t.fraction[1]));f.append(num,den);group.append(f)}else group.append(guideSlot(t));line.append(group)}if(pending.length)line.append(...pending);return line}
+function guideAccount(c,solved=false){let outer=el('div','guide-account');outer.append(el('div','diagram-title','材料勘定（円）'));let ledger=el('div','guide-ledger');for(const side of ['debit','credit']){let col=el('div','guide-ledger-side');col.append(el('div','guide-ledger-head',side==='debit'?'借方':'貸方'));for(const f of c.account[side]){let r=el('div','guide-ledger-row'+(f.label.endsWith('合計')?' guide-total':''));if(solved)r.append(el('span','',f.label),el('strong','',String(f.value)+'円'));else r.append(guideSlot(f));col.append(r)}ledger.append(col)}outer.append(ledger);return outer}
+function solvedTokens(tokens){return tokens.map(t=>typeof t==='string'?t:t.fraction?'（'+solvedTokens(t.fraction[0])+'）÷（'+solvedTokens(t.fraction[1])+'）':String(t.value)+(t.unit?unit(t.unit):'')).join(' ')}
+function sourcePages(){return ({'2-1':{all:'5–6',ext:'6',pc:'6',pf:'7'},'2-2':{act:'9',pc:'9–10',pr:'10'},'2-3':{purchase:'12',loss:'12'}})[q.source?.problemNumber]?.[q.steps[stepIndex].id]||''}
+function renderGuide(){let root=el('section','guide-section');let top=el('div','guide-intro');top.append(el('h2','','解法ガイド'),el('p','muted','教材の解答・解説 '+sourcePages()+'頁の計算順序に準拠'),el('p','','解説を読み、式の空欄に数値を入力してください。最終解答まで自分で計算します。通常モードの解答には転記されません。'));let progress=el('p','guide-progress');progress.id='guideProgress';top.append(progress);root.append(top);
+ for(const [i,c] of guideCards().entries()){let box=el('section','guide-card'),heading=el('div','guide-card-heading');heading.append(el('span','guide-number',i+1),el('h3','',c.title));box.append(heading,el('p','guide-explanation',c.explain));if(c.account)box.append(guideAccount(c));for(const r of c.rows){let group=el('div','guide-row');group.append(el('p','guide-row-title',r.title),formulaTokens(r.tokens));box.append(group)}let action=el('div','guide-card-actions'),btn=el('button','', 'この手順を確認');btn.type='button';btn.addEventListener('click',()=>gradeGuide(false,c));let fields=cardFields(c),d=guideDraft(),checked=fields.filter(f=>d.marks[f.id]).length,correct=fields.filter(f=>d.marks[f.id]==='correct').length;action.append(btn,el('span','muted',checked?(correct===fields.length?'全欄正解':correct+' / '+fields.length+' 欄正解'):'未確認'));box.append(action);root.append(box)}
+ let end=el('div','guide-next'),b=el('button','primary','通常モードで解く');b.type='button';b.addEventListener('click',()=>switchAnswerMode('normal'));end.append(el('p','muted','解法が理解できたら、通常モードでもう一度解いてみましょう。'),b);root.append(end);return root}
+function gradeGuide(all,card=null){let fields=card?cardFields(card):all?q.steps.flatMap(guideFields):guideFields(),d=guideDraft(),score=0,finalScore=0,finalTotal=0,blank=0;for(const f of fields){let v=guideVerdict(f,d.values[f.id]);d.marks[f.id]=v;if(v==='correct')score++;if(v==='blank')blank++;if(f.finalFieldId){finalTotal++;if(v==='correct')finalScore++}}d.updatedAt=new Date().toISOString();renderStep();let text=(card?'手順の確認':all?'全小問ガイド':'この小問ガイド')+'：'+score+' / '+fields.length+'欄正解'+(blank?'（未入力 '+blank+'）':'')+(finalTotal?'　最終解答 '+finalScore+' / '+finalTotal:'')+(score===fields.length?' · 全欄正解！':' · 誤り・未入力を見直しましょう。');message('gradeMsg',text);if(!card){state.guideAttempts??=[];state.guideAttempts.push({attemptId:globalThis.crypto?.randomUUID?.()||'guide-'+Date.now()+'-'+Math.random(),questionId:q.id,revision:q.revision,guideVersion:'0.1.9',scope:all?'all':q.steps[stepIndex].id,score,total:fields.length,finalScore,finalTotal,answers:Object.fromEntries(fields.map(f=>[f.id,d.values[f.id]??''])),hintsUsed:d.hintsUsed.slice(),finishedAt:new Date().toISOString()});renderAttempts()}save()}
+function renderAnswerMode(){let available=guideAvailable(),on=guideMode();$('normalAdvice').hidden=on;$('modeLabel').textContent=on?'ガイド · 立式あり':'Lv1 図枠あり';$('guideModeBtn').disabled=!available;$('guideModeBtn').className=on?'primary':'';$('normalModeBtn').className=on?'':'primary';$('normalModeBtn').setAttribute('aria-pressed',String(!on));$('guideModeBtn').setAttribute('aria-pressed',String(on));$('modeHelp').textContent=on?'ガイドの入力・採点履歴は通常モードと別に保存します。':available?'解き方を確認したいときはガイドモードへ。':'この問題はガイド未対応です。';$('stepGrade').textContent=on?'この小問のガイド採点':'この小問を採点';$('allGrade').textContent=on?'全小問のガイド採点':'全小問を採点';$('dockGrade').textContent=on?'ガイド採点':'途中採点';$('retry').textContent=on?'ガイドを白紙にする':'白紙再挑戦'}
+function switchAnswerMode(mode){if(mode==='guide'&&!guideAvailable())return;state.settings.answerMode=mode;selectedField=null;gradeResult={};message('gradeMsg','');message('hintMsg','');$('explanation').hidden=true;$('memo').value=learningDraft().scratch||'';renderStep();renderAttempts();updateCalc();save();$('stepTitle').scrollIntoView({block:'nearest'})}
+bind('normalModeBtn',()=>switchAnswerMode('normal'));bind('guideModeBtn',()=>switchAnswerMode('guide'));
 function renderStep(){let st=q.steps[stepIndex],v=stepView(st);$('stepTitle').textContent=(stepIndex+1)+' / '+q.steps.length+'　'+st.title+(st.materialImportance?' · '+st.materialImportance:'');$('prevStep').disabled=stepIndex===0;$('nextStep').disabled=stepIndex===q.steps.length-1;
  let extra=$('stepExtra');extra.hidden=!v?.extra.length;if(v?.extra.length)renderMaterialList(extra,v.extra);else extra.replaceChildren();
  let prompt=$('stepPrompt');prompt.hidden=!v;prompt.textContent=v?.prompt||'';
  let ds=st.diagramIds.map(id=>q.diagrams.find(d=>d.id===id)),ids=finalIds(st),work=el('section','work-section');if(ids.length)work.append(el('h2','','① 下書き・途中計算'),el('p','muted','必要な計算をここで整理できます。下書きは任意です。収支合計は自分で確認してください。'));
- if(v)work.append(...v.works.map(renderWorkTable),...v.boxes.map(id=>draw(q.diagrams.find(d=>d.id===id))));else work.append(...ds.filter(d=>!(ids.length&&d.id.endsWith('-results')&&d.title.startsWith('最終解答の確認'))).map(draw));
- let final=finalSection(st);$('diagrams').replaceChildren(...(final?[work,final]:[work]));state.settings.steps[q.id]=stepIndex;let pairs=list(),i=pairs.findIndex(x=>x.q.id===q.id);$('prevQ').disabled=i===0;$('nextQ').disabled=i===pairs.length-1}
+ if(!guideMode()){if(v)work.append(...v.works.map(renderWorkTable),...v.boxes.map(id=>draw(q.diagrams.find(d=>d.id===id))));else work.append(...ds.filter(d=>!(ids.length&&d.id.endsWith('-results')&&d.title.startsWith('最終解答の確認'))).map(draw));}
+ let final=guideMode()?null:finalSection(st);renderAnswerMode();if(guideMode()){$('diagrams').replaceChildren(renderGuide());updateGuideProgress()}else $('diagrams').replaceChildren(...(final?(v&&!v.works.length&&!v.boxes.length?[final]:[work,final]):[work]));state.settings.steps[q.id]=stepIndex;let pairs=list(),i=pairs.findIndex(x=>x.q.id===q.id);$('prevQ').disabled=i===0;$('nextQ').disabled=i===pairs.length-1}
 function moveStep(n){if(stepIndex+n<0||stepIndex+n>=q.steps.length)return;stepIndex+=n;selectedField=null;message('hintMsg','');message('gradeMsg','');$('explanation').hidden=true;renderStep();updateCalc();save();$('stepTitle').scrollIntoView({block:'nearest'})}
 function goQ(n){let p=list(),i=p.findIndex(x=>x.q.id===q.id);if(p[i+n]){load(p[i+n]);window.scrollTo(0,0)}}
-function grade(all){let scope=[...new Set((all?q.steps:[q.steps[stepIndex]]).flatMap(activeIds))],finals=scope.filter(isFinal),aux=scope.filter(id=>!isFinal(id));if(!finals.length){finals=scope;aux=[]}let fg=C.grade(q,draft().values,finals),ag=C.grade(q,draft().values,aux);Object.assign(gradeResult,fg.detail,ag.detail);renderStep();canExplain=true;$('explainBtn').disabled=false;message('gradeMsg',(all?'全小問':'この小問')+' 最終解答：'+fg.score+' / '+fg.total+'点'+(fg.blank?'（未入力 '+fg.blank+'）':'')+' · '+(fg.score===fg.total?'満点':'誤りを見直しましょう。')+(aux.length?'\n途中計算（任意）：'+ag.score+' / '+ag.total+'点':'')+'\n合計欄は自己検算用・採点外です。');if(all){let now=new Date().toISOString();state.attempts.push({attemptId:globalThis.crypto?.randomUUID?.()||'attempt-'+Date.now()+'-'+Math.random(),questionId:q.id,revision:q.revision,datasetVersion:pack.datasetVersion,issuedSnapshot:q,answers:{...draft().values},workValues:{...draft().workValues},boxTotals:{...draft().boxTotals},finalScore:fg.score,finalTotal:fg.total,auxScore:ag.score,auxTotal:ag.total,gradingVersion:"0.1.6",startedAt:draft().startedAt,finishedAt:now,seconds:Math.max(0,Math.round((Date.now()-Date.parse(draft().startedAt))/1000)),strictScore:fg.score,methodScore:0,total:fg.total,result:fg.score===fg.total?'correct':'incorrect',level:1,mode:pack.kind==='fixture'?'fixture':'normal',hintsUsed:draft().hintsUsed.slice(),scratch:draft().scratch});renderAttempts();save()}}
-function renderAttempts(){let a=state.attempts.filter(a=>a.questionId===q.id).slice(-12).reverse();$('attempts').replaceChildren(...(a.length?a.map(a=>el('div','history-row',new Date(a.finishedAt).toLocaleString('ja-JP')+'　'+a.strictScore+'/'+a.total+'点'+(a.gradingVersion==='0.1.6'?'（最終解答）':'（旧版・補助欄含む）')+'　ヒント '+a.hintsUsed.length+'回')):[el('p','muted','全小問採点の履歴はありません。')]))}
+function grade(all){if(guideMode()){gradeGuide(all);return}let scope=[...new Set((all?q.steps:[q.steps[stepIndex]]).flatMap(activeIds))],finals=scope.filter(isFinal),aux=scope.filter(id=>!isFinal(id));if(!finals.length){finals=scope;aux=[]}let fg=C.grade(q,draft().values,finals),ag=C.grade(q,draft().values,aux);Object.assign(gradeResult,fg.detail,ag.detail);renderStep();canExplain=true;$('explainBtn').disabled=false;message('gradeMsg',(all?'全小問':'この小問')+' 最終解答：'+fg.score+' / '+fg.total+'点'+(fg.blank?'（未入力 '+fg.blank+'）':'')+' · '+(fg.score===fg.total?'満点':'誤りを見直しましょう。')+(aux.length?'\n途中計算（任意）：'+ag.score+' / '+ag.total+'点':'')+'\n合計欄は自己検算用・採点外です。');if(all){let now=new Date().toISOString();state.attempts.push({attemptId:globalThis.crypto?.randomUUID?.()||'attempt-'+Date.now()+'-'+Math.random(),questionId:q.id,revision:q.revision,datasetVersion:pack.datasetVersion,issuedSnapshot:q,answers:{...draft().values},workValues:{...draft().workValues},boxTotals:{...draft().boxTotals},finalScore:fg.score,finalTotal:fg.total,auxScore:ag.score,auxTotal:ag.total,gradingVersion:"0.1.6",startedAt:draft().startedAt,finishedAt:now,seconds:Math.max(0,Math.round((Date.now()-Date.parse(draft().startedAt))/1000)),strictScore:fg.score,methodScore:0,total:fg.total,result:fg.score===fg.total?'correct':'incorrect',level:1,mode:pack.kind==='fixture'?'fixture':'normal',hintsUsed:draft().hintsUsed.slice(),scratch:draft().scratch});renderAttempts();save()}}
+function renderAttempts(){if(guideMode()){let a=(state.guideAttempts||[]).filter(a=>a.questionId===q.id).slice(-12).reverse();$('attempts').replaceChildren(...(a.length?a.map(a=>el('div','history-row',new Date(a.finishedAt).toLocaleString('ja-JP')+'　ガイド '+(a.guideVersion?'v'+a.guideVersion+' ':'')+(a.scope==='all'?'全小問':q.steps.find(s=>s.id===a.scope)?.title||a.scope)+'　'+a.score+'/'+a.total+'欄　最終 '+a.finalScore+'/'+a.finalTotal)):[el('p','muted','ガイドの採点履歴はありません。')]));return}let a=state.attempts.filter(a=>a.questionId===q.id).slice(-12).reverse();$('attempts').replaceChildren(...(a.length?a.map(a=>el('div','history-row',new Date(a.finishedAt).toLocaleString('ja-JP')+'　'+a.strictScore+'/'+a.total+'点'+(a.gradingVersion==='0.1.6'?'（最終解答）':'（旧版・補助欄含む）')+'　ヒント '+a.hintsUsed.length+'回')):[el('p','muted','全小問採点の履歴はありません。')]))}
 function answerText(f){return (f.role==='given'?f.givenValue:f.options?f.options.find(o=>o.id===f.answer.value)?.label:f.answer.value)+' '+unit(f.unit)}
-function explanation(){let e=$('explanation');e.hidden=false;draft().hintsUsed.push({fieldId:'simple-explanation',at:new Date().toISOString()});let st=q.steps[stepIndex],ids=finalIds(st);e.replaceChildren(el('h3','','簡易解答・正答：'+st.title));for(const id of ids.length?ids:st.fieldIds){let f=getF(id);e.append(el('p','',f.label.replace('最終解答：','')+'：'+answerText(f)))}save()}
-function selectedTarget(){if(!selectedField)return null;if(selectedField.startsWith('work-')){let f=getF(selectedField.slice(5));return f?{...f,label:'下書き：'+f.label.replace('最終解答：','')}:null}if(selectedField.startsWith('total-')){for(const ck of q.grading.consistencyChecks||[])for(const side of ['debit','credit'])if(selectedField==='total-'+ck.id+'-'+side)return {label:(side==='debit'?'借方':'貸方')+'合計',unit:ck.unit,type:'number'};return null}return getF(selectedField)}
+function explanation(){let e=$('explanation');e.hidden=false;learningDraft().hintsUsed.push({fieldId:'simple-explanation',at:new Date().toISOString()});let st=q.steps[stepIndex],ids=finalIds(st);e.replaceChildren(el('h3','','簡易解答・正答：'+st.title));for(const id of ids.length?ids:st.fieldIds){let f=getF(id);e.append(el('p','',f.label.replace('最終解答：','')+'：'+answerText(f)))}save()}
+function selectedTarget(){if(!selectedField)return null;if(guideMode()){let f=guideTarget(selectedField);return f?{...f,type:f.unit==='%'?'percent':'number'}:null}if(selectedField.startsWith('work-')){let f=getF(selectedField.slice(5));return f?{...f,label:'下書き：'+f.label.replace('最終解答：','')}:null}if(selectedField.startsWith('total-')){for(const ck of q.grading.consistencyChecks||[])for(const side of ['debit','credit'])if(selectedField==='total-'+ck.id+'-'+side)return {label:(side==='debit'?'借方':'貸方')+'合計',unit:ck.unit,type:'number'};return null}return getF(selectedField)}
 function updateCalc(){const c=state.calculator;$('calcDisplay').value=c.expr||'0';let f=selectedTarget();$('target').textContent=f?'転記先：'+f.label+'（'+unit(f.unit)+'）':'先に図の入力欄をタップしてください。';$('transfer').disabled=!f||!['number','percent'].includes(f.type);$('calcHistory').replaceChildren(...c.history.slice(-6).reverse().map(h=>el('div','',h.expr+' = '+h.result)))}
 function calcKey(k){let c=state.calculator;message('calcError','');try{if(k==='C'){c.expr='';c.evaluated=false;c.repeat=null}else if(k==='⌫'){c.expr=c.expr.slice(0,-1);c.evaluated=false;c.repeat=null}else if(k==='='){let expr=c.expr;if(c.evaluated&&c.repeat)expr+=c.repeat;let result=C.calculate(expr);if(!c.evaluated){let match=expr.match(/^([+-]?(?:\d+(?:\.\d*)?|\.\d+))([+\-*/×÷−])([+-]?(?:\d+(?:\.\d*)?|\.\d+)%?)$/);c.repeat=match?match[2]+match[3]:null}c.history.push({expr,result});c.history=c.history.slice(-40);c.expr=String(result);c.evaluated=true}else{if(c.evaluated&&!['+','−','×','÷','%'].includes(k)){c.expr='';c.repeat=null}c.evaluated=false;c.expr+=k;if(c.expr.length>160)throw Error('式が長すぎます')}updateCalc();schedule()}catch(e){message('calcError',e.message)}}
 function bind(id,fn){$(id).addEventListener('click',fn)}
 bind('settingsBtn',()=>{$('dataPanel').hidden=!$('dataPanel').hidden});bind('fixtureMode',()=>{if(state.settings.mode==='fixture'&&!normalPairs().length){message('importMsg','先に個人用問題パックを読み込んでください。');return}state.settings.mode=state.settings.mode==='fixture'?'normal':'fixture';state.settings.selected=null;choiceList()});
 $('packFile').addEventListener('change',async e=>{try{let f=e.target.files[0];if(!f)return;if(f.size>2e6)throw Error('2MBを超えています');let p=C.validate(JSON.parse(await f.text()));let prior=[BUILTIN_FIXTURE,BUILTIN_WORKBOOK,...state.packs].flatMap(p=>p.questions);if(p.questions.some(q=>prior.some(o=>o.id===q.id)))throw Error('既存問題IDと重複。上書きせず中止しました。');if(storageReadBlocked)throw Error('保存読込エラーのため取り込み停止');if(!confirm(p.kind+' / '+p.datasetId+' / '+p.questions.length+'題を追加しますか？'))return;state.packs.push(p);state.settings.mode=p.kind==='fixture'?'fixture':'normal';state.settings.selected=p.questions[0].id;save();choiceList();message('importMsg',storageOK?'読込・保存完了：'+p.questions.length+'題':'読込しましたが端末保存に失敗しました。')}catch(err){message('importMsg','取り込み失敗：'+err.message)}finally{e.target.value=''}});
 bind('backup',()=>{let a=el('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({appId:C.APP,schemaVersion:1,exportedAt:new Date().toISOString(),data:state},null,2)],{type:'application/json'}));a.download='cost-lab-backup-'+new Date().toISOString().slice(0,10)+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)});
-$('qselect').addEventListener('change',()=>{let item=list().find(x=>x.q.id===$('qselect').value);if(item)load(item)});bind('prevStep',()=>moveStep(-1));bind('nextStep',()=>moveStep(1));bind('prevQ',()=>goQ(-1));bind('nextQ',()=>goQ(1));bind('stepGrade',()=>grade(false));bind('dockGrade',()=>{grade(false);$('gradeMsg').scrollIntoView({block:'center'})});bind('allGrade',()=>grade(true));bind('explainBtn',explanation);bind('hintBtn',()=>{let f=selectedTarget();if(!f){message('hintMsg','まず入力欄を選択してください。');return}draft().hintsUsed.push({fieldId:f.id,at:new Date().toISOString()});message('hintMsg',selectedField.startsWith('total-')?'借方・貸方を別々に合計し、自分で比較してください。':fieldHint(f));save()});$('memo').addEventListener('input',()=>{draft().scratch=$('memo').value;draft().updatedAt=new Date().toISOString();schedule()});
-bind('retry',()=>{if(confirm('現在の下書きだけを白紙にしますか？採点履歴は残ります。')){delete state.drafts[q.id];state.settings.steps[q.id]=0;load({q,p:pack})}});bind('materialBtn',()=>{$('materialDetails').open=true;$('materialDetails').scrollIntoView({block:'start'})});
-for(const k of ['C','⌫','(',')','7','8','9','÷','4','5','6','×','1','2','3','−','0','.','%','+','=']){let b=el('button',k==='='?'primary':'',k);if(k==='=')b.style.gridColumn='1 / -1';b.addEventListener('click',()=>calcKey(k));$('calcKeys').append(b)}bind('calcBtn',()=>{setCalc($('calc').hidden);updateCalc()});bind('calcClose',()=>{setCalc(false)});bind('transfer',()=>{try{if(!selectedField)return;let x=C.calculate(state.calculator.expr);let manual=selectedField.startsWith('work-')||selectedField.startsWith('total-');if(manual)setManual(selectedField,String(x));else setValue(selectedField,String(x));setCalc(false);document.getElementById((manual?'manual-':'field-')+selectedField)?.focus({preventScroll:true})}catch(e){message('calcError',e.message)}});
+$('qselect').addEventListener('change',()=>{let item=list().find(x=>x.q.id===$('qselect').value);if(item)load(item)});bind('prevStep',()=>moveStep(-1));bind('nextStep',()=>moveStep(1));bind('prevQ',()=>goQ(-1));bind('nextQ',()=>goQ(1));bind('stepGrade',()=>grade(false));bind('dockGrade',()=>{grade(false);$('gradeMsg').scrollIntoView({block:'center'})});bind('allGrade',()=>grade(true));bind('explainBtn',explanation);bind('hintBtn',()=>{let f=selectedTarget();if(!f){message('hintMsg','まず入力欄を選択してください。');return}learningDraft().hintsUsed.push({fieldId:f.id,at:new Date().toISOString()});message('hintMsg',guideMode()?'「'+f.label+'」に該当する資料または直前の計算結果を確認してください。':selectedField.startsWith('total-')?'借方・貸方を別々に合計し、自分で比較してください。':fieldHint(f));save()});$('memo').addEventListener('input',()=>{learningDraft().scratch=$('memo').value;learningDraft().updatedAt=new Date().toISOString();schedule()});
+bind('retry',()=>{if(guideMode()){if(confirm('ガイドの入力だけを白紙にしますか？通常モードと履歴は残ります。')){delete state.guideDrafts[q.id];state.settings.steps[q.id]=0;load({q,p:pack})}return}if(confirm('現在の下書きだけを白紙にしますか？採点履歴は残ります。')){delete state.drafts[q.id];state.settings.steps[q.id]=0;load({q,p:pack})}});bind('materialBtn',()=>{$('materialDetails').open=true;$('materialDetails').scrollIntoView({block:'start'})});
+for(const k of ['C','⌫','(',')','7','8','9','÷','4','5','6','×','1','2','3','−','0','.','%','+','=']){let b=el('button',k==='='?'primary':'',k);if(k==='=')b.style.gridColumn='1 / -1';b.addEventListener('click',()=>calcKey(k));$('calcKeys').append(b)}bind('calcBtn',()=>{setCalc($('calc').hidden);updateCalc()});bind('calcClose',()=>{setCalc(false)});bind('transfer',()=>{try{if(!selectedField)return;let x=C.calculate(state.calculator.expr);let manual=selectedField.startsWith('work-')||selectedField.startsWith('total-');if(guideMode())setGuideValue(selectedField,String(x));else if(manual)setManual(selectedField,String(x));else setValue(selectedField,String(x));setCalc(false);document.getElementById(guideMode()?selectedField:(manual?'manual-':'field-')+selectedField)?.focus({preventScroll:true})}catch(e){message('calcError',e.message)}});
 window.addEventListener('pagehide',save);window.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')save()});
 
 function setCalc(open){$('calc').hidden=!open;if(document.body){if(open)document.body.classList.add('calc-open');else document.body.classList.remove('calc-open')}}
 function study(){state.study??={};return state.study[q.id]??={stars:0,bookmark:false,understanding:'',review:'',notes:[]}}
 function renderStudy(){let m=study(),root=$('studyMeta');root.replaceChildren(el('p','muted','教材重要度：'+(q.source?.materialImportance||'小問別 '+q.steps.map(x=>x.materialImportance||'未設定').join('/'))+' ／ 推奨重要度：'+(q.recommendedImportance||'未設定')+' ／ 難易度：'+(q.difficulty||'未設定')));let row=el('div','actions');for(let n=0;n<=5;n++){let b=el('button',n===m.stars?'primary':'',n===0?'解除':'★'+n);b.addEventListener('click',()=>{m.stars=n;changed();renderStudy()});row.append(b)}root.append(row);let b=el('button','',m.bookmark?'★ ブックマーク済':'☆ ブックマーク');b.addEventListener('click',()=>{m.bookmark=!m.bookmark;changed();renderStudy()});root.append(b);let sel=el('select');for(let v of ['','未理解','要復習','概ね理解','習得']){let o=el('option','',v||'理解度未設定');o.value=v;sel.append(o)}sel.value=m.understanding;sel.addEventListener('change',()=>{m.understanding=sel.value;changed()});let date=el('input');date.type='date';date.value=m.review;date.addEventListener('change',()=>{m.review=date.value;changed()});root.append(el('p','muted','理解度'),sel,el('p','muted','復習日'),date);function changed(){m.updatedAt=new Date().toISOString();save()}}
-function renderAI(){let root=$('aiNotes'),m=study();root.replaceChildren();for(let n of m.notes){if(n.deletedAt)continue;let box=el('details','details'),summary=el('summary','',n.title||'AI追加解説');box.append(summary,el('p','muted',n.createdAt));for(let [key,label] of [['title','タイトル'],['source','出典'],['body','解説本文']]){let x=el(key==='body'?'textarea':'input',key==='body'?'memo ai-body':'');x.value=n[key]||'';x.placeholder=label;x.addEventListener('input',()=>{n[key]=x.value;n.updatedAt=new Date().toISOString();if(key==='title')summary.textContent=x.value||'AI追加解説';schedule()});box.append(el('p','muted',label),x)}let del=el('button','','削除');del.addEventListener('click',()=>{if(confirm('この解説を削除しますか？')){n.deletedAt=new Date().toISOString();save();renderAI()}});box.append(del);root.append(box)}}
-bind('addAi',()=>{study().notes.push({id:globalThis.crypto?.randomUUID?.()||String(Date.now()),title:'AI追加解説',source:'',body:'',createdAt:new Date().toISOString()});save();renderAI()});
-function hintControl(label,content,id){let wrap=el('div','hint-control'),b=el('button','hint-small','? ヒント'),p=el('p','hint-content',content);p.hidden=true;b.setAttribute('aria-label',label+'のヒント');b.addEventListener('click',()=>{p.hidden=!p.hidden;if(!p.hidden){draft().hintsUsed.push({fieldId:id,at:new Date().toISOString()});save()}});wrap.append(b,p);return wrap}
+let openNote=null,noteMode='read',noteRange=null,noteReturnFocus=null,noteDirty=false;
+function noteQuestionLabel(id){let hit=normalPairs().find(x=>x.q.id===id);return hit?'問題 '+(hit.q.source?.problemNumber||'')+' '+(CH02_PRESENTATION[id]?.title||hit.q.title):id}
+function noteDate(n){let d=new Date(n.updatedAt||n.createdAt||0);return isNaN(d.getTime())?'':d.toLocaleString('ja-JP')}
+function noteButton(label,fn,cls=''){let b=el('button',cls,label);b.type='button';b.addEventListener('click',fn);return b}
+function noteStatus(msg){$('noteStatus').textContent=msg}
+function renderAI(){
+ let root=$('aiNotes'),m=study(),query=$('aiSearch').value||'',globalSearch=!!query.trim(),rows=[];root.replaceChildren();
+ for(const [id,meta] of Object.entries(globalSearch?(state.study||{}):{[q.id]:m}))for(const n of meta.notes||[])if(NoteRich.matches(n,query))rows.push({id,n});
+ if(!rows.length){root.append(el('p','muted',globalSearch?'一致する解説はありません。':'保存済みの解説はありません。'));return}
+ root.append(el('p','muted ai-count',globalSearch?'全問題の検索結果：'+rows.length+'件':rows.length+'件の保存済み解説'));
+ for(const {id,n} of rows){let box=el('details','ai-note-card'),summary=el('summary','ai-note-summary',n.title||'AI追加解説'),meta=el('p','muted',[globalSearch?noteQuestionLabel(id):'',n.source,noteDate(n)].filter(Boolean).join(' · ')),reading=el('article','rich-note');reading.innerHTML=NoteRich.noteHTML(n);
+ let actions=el('div','actions ai-note-actions');actions.append(noteButton('全画面',()=>showNote(n,id,'read')),noteButton('編集',()=>showNote(n,id,'edit')),noteButton('コピー',()=>copyNote(n,meta)),noteButton('削除',()=>{if(confirm('この解説を削除しますか？')){n.deletedAt=new Date().toISOString();save();renderAI()}}));box.append(summary,meta,reading,actions);root.append(box)}
+}
+function setNoteMode(mode){noteMode=mode;let n=openNote.n;$('noteRead').hidden=mode!=='read';$('noteEdit').hidden=mode!=='edit';$('noteSave').hidden=mode!=='edit';$('noteEditBtn').hidden=mode==='edit';$('noteHeading').textContent=mode==='edit'?'AI解説を編集':n.title||'AI追加解説';$('noteContext').textContent=noteQuestionLabel(openNote.id);noteRange=null;noteDirty=false;
+ if(mode==='read'){$('noteReadMeta').textContent=[n.source,noteDate(n)].filter(Boolean).join(' · ');$('noteReadBody').innerHTML=NoteRich.noteHTML(n);$('noteRead').scrollTop=0}
+ else{$('noteTitle').value=n.title||'';$('noteSource').value=n.source||'';$('noteEditor').innerHTML=NoteRich.noteHTML(n);$('noteMarkdownPanel').hidden=true;$('noteMarkdown').value='';$('noteEdit').scrollTop=0}
+}
+function showNote(n,id,mode){noteReturnFocus=document.activeElement;openNote={n,id};$('noteOverlay').hidden=false;document.body?.classList.add('note-open');setNoteMode(mode);noteStatus('');$('noteClose').focus()}
+function storeNote(force=false){
+ if(!openNote||noteMode!=='edit')return;
+ if(!force)noteDirty=true;if(force&&!noteDirty){save();noteStatus(!storageReadBlocked&&storageOK?'端末内に保存しました。':'保存できません。設定から学習データを出力してください。');return}
+ let n=openNote.n,body=$('noteEditor'),html=NoteRich.cleanHTML(body.innerHTML||'');
+ n.title=$('noteTitle').value;n.source=$('noteSource').value;n.richHtml=html;n.body=NoteRich.plain(html);n.updatedAt=new Date().toISOString();n.format='rich-html-v1';if(force){save();noteStatus(!storageReadBlocked&&storageOK?'端末内に保存しました。':'保存できません。設定から学習データを出力してください。')}else{schedule();noteStatus('編集中・自動保存')}
+}
+function closeNote(){if(!openNote)return;if(noteMode==='edit'){storeNote(true);if((storageReadBlocked||!storageOK)&&!confirm('端末への保存に失敗しました。閉じた後、設定の学習データ出力で保全してください。閉じますか？'))return}$('noteOverlay').hidden=true;document.body?.classList.remove('note-open');openNote=null;noteRange=null;renderAI();if(noteReturnFocus?.isConnected)noteReturnFocus.focus();else $('addAi').focus()}
+function keepNoteRange(){if(!openNote||noteMode!=='edit'||!window.getSelection)return;let sel=window.getSelection();if(sel?.rangeCount){let r=sel.getRangeAt(0);if($('noteEditor').contains(r.commonAncestorContainer))noteRange=r.cloneRange()}}
+function restoreNoteRange(){let editor=$('noteEditor');editor.focus();let sel=window.getSelection?.();if(!sel)return;if(noteRange&&editor.contains(noteRange.commonAncestorContainer)){sel.removeAllRanges();sel.addRange(noteRange)}else if(document.createRange){let r=document.createRange();r.selectNodeContents(editor);r.collapse(false);sel.removeAllRanges();sel.addRange(r)}}
+function formatSelectionFallback(cmd,val){let sel=window.getSelection?.(),r=sel?.rangeCount?sel.getRangeAt(0):null;if(!r||r.collapsed||!$('noteEditor').contains(r.commonAncestorContainer))return false;let tags={bold:'strong',italic:'em',underline:'u'},styles={foreColor:'color',hiliteColor:'background-color',fontSize:'font-size'},e=document.createElement(tags[cmd]||'span');if(!tags[cmd]){let key=styles[cmd],v=cmd==='fontSize'?({'2':'13px','3':'16px','5':'24px'})[val]:NoteRich.color(val);if(!key||!v)return false;e.setAttribute('style',key+':'+v)}e.append(r.extractContents());r.insertNode(e);r.selectNodeContents(e);sel.removeAllRanges();sel.addRange(r);return true}
+function noteCommand(cmd,val=null){keepNoteRange();restoreNoteRange();let ok=false;try{if(document.execCommand){document.execCommand('styleWithCSS',false,true);ok=document.execCommand(cmd,false,val)||(cmd==='hiliteColor'&&document.execCommand('backColor',false,val))}}catch{}if(!ok)try{ok=formatSelectionFallback(cmd,val)}catch{}if(ok){keepNoteRange();storeNote()}else noteStatus('装飾できませんでした。本文の文字を選択してから再度お試しください。')}
+function insertNoteHtml(html){html=NoteRich.cleanHTML(html);restoreNoteRange();let inserted=false;try{inserted=!!document.execCommand?.('insertHTML',false,html)}catch{}
+ if(!inserted&&document.createRange){let sel=window.getSelection(),r=sel?.rangeCount?sel.getRangeAt(0):null;if(r&&$('noteEditor').contains(r.commonAncestorContainer)){r.deleteContents();let t=document.createElement('template');t.innerHTML=html;let end=t.content.lastChild;r.insertNode(t.content);if(end){r.setStartAfter(end);r.collapse(true);sel.removeAllRanges();sel.addRange(r)}}else $('noteEditor').insertAdjacentHTML('beforeend',html)}
+ keepNoteRange();storeNote()
+}
+function copyNote(n,out){let html=NoteRich.noteHTML(n),plain=typeof n.richHtml==='string'?NoteRich.plain(html):n.body||'';
+ const report=txt=>{if(out)out.textContent=txt;else noteStatus(txt)};
+ function fallback(){try{let a=document.createElement('textarea');a.value=plain;a.style.position='fixed';a.style.opacity='0';document.body.append(a);a.select();let ok=document.execCommand('copy');a.remove();report(ok?'コピーしました。':'コピーできませんでした。本文を選択してコピーしてください。')}catch{report('コピーできませんでした。本文を選択してコピーしてください。')}}
+ try{if(navigator.clipboard?.write&&typeof ClipboardItem!=='undefined'){navigator.clipboard.write([new ClipboardItem({'text/plain':new Blob([plain],{type:'text/plain'}),'text/html':new Blob([html],{type:'text/html'})})]).then(()=>report('コピーしました。')).catch(()=>{if(navigator.clipboard?.writeText)navigator.clipboard.writeText(plain).then(()=>report('テキストをコピーしました。')).catch(fallback);else fallback()})}else if(navigator.clipboard?.writeText)navigator.clipboard.writeText(plain).then(()=>report('テキストをコピーしました。')).catch(fallback);else fallback()}catch{fallback()}
+}
+$('aiSearch').addEventListener('input',renderAI);bind('aiSearchClear',()=>{$('aiSearch').value='';renderAI()});
+bind('addAi',()=>{let n={id:globalThis.crypto?.randomUUID?.()||'note-'+Date.now()+'-'+Math.random().toString(36).slice(2),title:'AI追加解説',source:'',body:'',createdAt:new Date().toISOString()};study().notes.push(n);save();renderAI();showNote(n,q.id,'edit')});
+bind('noteClose',closeNote);bind('noteEditBtn',()=>{if(openNote)setNoteMode('edit')});bind('noteSave',()=>{if(openNote){storeNote(true);if(storageOK&&!storageReadBlocked){setNoteMode('read');renderAI();noteStatus('端末内に保存しました。')}}});bind('noteCopy',()=>{if(openNote){if(noteMode==='edit')storeNote(true);copyNote(openNote.n)}});
+for(const id of ['noteTitle','noteSource','noteEditor'])$(id).addEventListener('input',()=>storeNote());
+$('noteEditor').addEventListener('paste',e=>{e.preventDefault();if(!e.clipboardData){noteStatus('貼り付け内容を読み取れません。Markdown貼り付け欄を使用してください。');return}keepNoteRange();let h=e.clipboardData.getData('text/html'),t=e.clipboardData.getData('text/plain');insertNoteHtml((h?NoteRich.cleanHTML(h):'')||NoteRich.markdown(t))});
+$('noteEditor').addEventListener('drop',e=>{e.preventDefault();if(e.dataTransfer){keepNoteRange();let h=e.dataTransfer.getData('text/html'),t=e.dataTransfer.getData('text/plain');insertNoteHtml((h?NoteRich.cleanHTML(h):'')||NoteRich.markdown(t))}});
+if(document.addEventListener)document.addEventListener('selectionchange',keepNoteRange);
+$('noteOverlay').addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();closeNote()}else if(e.key==='Tab'){let f=[...$('noteOverlay').querySelectorAll('button,input,textarea,[contenteditable]')].filter(x=>!x.disabled&&x.getClientRects().length);if(f.length&&e.shiftKey&&document.activeElement===f[0]){e.preventDefault();f.at(-1).focus()}else if(f.length&&!e.shiftKey&&document.activeElement===f.at(-1)){e.preventDefault();f[0].focus()}}});
+bind('noteMarkdownToggle',()=>{keepNoteRange();$('noteMarkdownPanel').hidden=!$('noteMarkdownPanel').hidden;if(!$('noteMarkdownPanel').hidden)$('noteMarkdown').focus()});
+bind('noteMarkdownInsert',()=>{let t=$('noteMarkdown').value;if(t){insertNoteHtml(NoteRich.markdown(t));$('noteMarkdown').value='';$('noteMarkdownPanel').hidden=true}});
+function tool(label,cmd,val,cls='',style=''){let b=noteButton(label,()=>noteCommand(cmd,val),'note-tool '+cls);b.setAttribute('title',label);if(style)b.setAttribute('style',style);b.addEventListener('mousedown',e=>e.preventDefault());$('noteTools').append(b)}
+tool('太字','bold',null,'bold-tool');tool('斜体','italic',null,'italic-tool');tool('下線','underline',null,'underline-tool');
+for(const [label,c] of [['黒','#20252a'],['赤','#b91c1c'],['青','#1d4ed8'],['緑','#047857'],['紫','#7e22ce']])tool(label,'foreColor',c,'','color:'+c+';font-weight:bold');
+for(const [label,c] of [['黄マーカー','#fff29a'],['桃マーカー','#ffd1e0'],['緑マーカー','#d1fae5']])tool(label,'hiliteColor',c,'','background-color:'+c);
+tool('小','fontSize','2');tool('標準','fontSize','3');tool('大','fontSize','5');tool('見出し','formatBlock','h2');tool('小見出し','formatBlock','h3');tool('本文','formatBlock','p');tool('箇条書き','insertUnorderedList');tool('番号','insertOrderedList');tool('装飾解除','removeFormat');
+let tableTool=noteButton('表を追加',()=>{keepNoteRange();insertNoteHtml('<table><tbody><tr><th>項目</th><th>内容</th></tr><tr><td>　</td><td>　</td></tr><tr><td>　</td><td>　</td></tr></tbody></table><p><br></p>')},'note-tool');tableTool.addEventListener('mousedown',e=>e.preventDefault());$('noteTools').append(tableTool);
+function hintControl(label,content,id){let wrap=el('div','hint-control'),b=el('button','hint-small','? ヒント'),p=el('p','hint-content',content);p.hidden=true;b.setAttribute('aria-label',label+'のヒント');b.addEventListener('click',()=>{p.hidden=!p.hidden;if(!p.hidden){learningDraft().hintsUsed.push({fieldId:id,at:new Date().toISOString()});save()}});wrap.append(b,p);return wrap}
 const HINTS={"2-1": {"all-fee": "購入原価に算入する副費を合計する。", "all-purchase": "購入代価に算入対象の副費を加える。", "all-totalq": "期首数量と購入数量を合計する。", "all-totalamount": "期首原価と購入原価を合計する。", "all-unit": "受入可能原価を受入可能数量で割る。", "all-consq": "受入可能数量から期末数量を引く。", "all-cons": "消費数量に適用単価を掛ける。", "all-end": "期末数量に評価単価を掛ける。", "ext-fee": "購入原価に算入する副費を合計する。", "ext-notIncluded": "内部副費のうち材料購入原価に算入しない額。", "ext-purchase": "購入代価に算入対象の副費を加える。", "ext-totalq": "期首数量と購入数量を合計する。", "ext-totalamount": "期首原価と購入原価を合計する。", "ext-unit": "受入可能原価を受入可能数量で割る。", "ext-consq": "受入可能数量から期末数量を引く。", "ext-cons": "消費数量に適用単価を掛ける。", "ext-end": "期末数量に評価単価を掛ける。", "pc-cons": "消費数量に適用単価を掛ける。", "pc-bookvariance": "実際消費額と予定消費額の差を材料貸方額で示す。", "pc-signed": "予定額－実際額。有利を正、不利を負とする。", "pf-budgetfee": "年間の副費予算を合計。", "pf-rate": "年間副費予算÷年間購入代価予算×100。", "pf-alloc": "当月購入代価×予定配賦率。", "pf-actual": "当月の材料副費の実際発生額を全費目合計する。", "pf-signed": "予定額－実際額。有利を正、不利を負とする。", "all-external": "外部への支払に該当する副費を集計。", "all-internal": "社内で発生した副費を集計。", "pc-unitdiff": "予定単価から実際単価を引く。", "pc-altvariance": "単価差に消費数量を掛ける。"}, "2-2": {"act-tq": "各購入取引の数量を合計する。", "act-actual": "各購入取引の数量×実際単価を合計する。", "act-avg": "実際購入原価÷購入数量。", "act-book": "受入数量から直接・間接消費数量を控除する。", "act-lossq": "帳簿数量から実地数量を控除する。", "act-loss": "減耗数量×評価単価。予定消費方式では実際単価、予定受入方式では予定単価。", "act-direct": "直接消費数量×当該方式の消費単価。", "act-indirect": "間接消費数量×当該方式の消費単価。", "act-end": "期末数量に評価単価を掛ける。", "pc-tq": "各購入取引の数量を合計する。", "pc-actual": "各購入取引の数量×実際単価を合計する。", "pc-avg": "実際購入原価÷購入数量。", "pc-book": "受入数量から直接・間接消費数量を控除する。", "pc-lossq": "帳簿数量から実地数量を控除する。", "pc-loss": "減耗数量×評価単価。予定消費方式では実際単価、予定受入方式では予定単価。", "pc-direct": "直接消費数量×当該方式の消費単価。", "pc-indirect": "間接消費数量×当該方式の消費単価。", "pc-end": "期末数量に評価単価を掛ける。", "pc-transfer": "不利差異を材料貸方に振り替える金額。", "pc-signed": "予定額－実際額。有利を正、不利を負とする。", "pc-timing": "予定価格を材料勘定に適用する取引時点を考える。", "pr-tq": "各購入取引の数量を合計する。", "pr-actual": "各購入取引の数量×実際単価を合計する。", "pr-avg": "実際購入原価÷購入数量。", "pr-book": "受入数量から直接・間接消費数量を控除する。", "pr-lossq": "帳簿数量から実地数量を控除する。", "pr-receipt": "購入数量×予定受入単価。", "pr-loss": "減耗数量×評価単価。予定消費方式では実際単価、予定受入方式では予定単価。", "pr-direct": "直接消費数量×当該方式の消費単価。", "pr-indirect": "間接消費数量×当該方式の消費単価。", "pr-end": "期末数量に評価単価を掛ける。", "pr-signed": "予定額－実際額。有利を正、不利を負とする。", "pr-timing": "予定価格を材料勘定に適用する取引時点を考える。", "pr-r1": "2日の購入数量×予定受入単価。", "pr-r2": "9日の購入数量×予定受入単価。", "pr-v1": "2日の予定受入額－実際購入額。", "pr-v2": "9日の予定受入額－実際購入額。", "pr-debitvariance": "取引別の不利差異を合計し借方額として示す。"}, "2-3": {"xf": "X購入代価×予定副費率。", "xnet": "X購入代価から値引と割戻を控除。", "xc": "控除後代価＋予定副費。", "yf": "Y購入代価×予定副費率。", "yclass": "早期支払による割引は金融上の収益か購入原価の減額か判断。", "yc": "Y購入代価＋予定副費。仕入割引は含めない。", "xunit": "X購入原価÷当月購入数量。", "xconsq": "期首＋購入－帳簿期末数量。", "xoldcons": "FIFOでは期首層を先に払い出す。", "xnewcons": "払出数量から期首層払出を引く。", "xconsa": "期首層原価と当月層払出原価を合計。", "xloss": "帳簿期末－実地期末。", "xnormalq": "購入数量×正常減耗率を上限とする。", "xabnormalq": "総減耗数量－正常減耗数量。", "xnormal": "正常減耗数量×残存層単価。", "xabnormal": "異常減耗数量×残存層単価。", "xend": "実地期末数量×残存層単価。", "xclass": "異常減耗は正常な製造活動に必要な原価か判断。", "yconsq": "期首＋購入－実地期末。", "ylossclass": "棚卸計算法では払出と減耗を分離できるか考える。", "xdiscountclass": "品質等による値引は購入代価の修正。", "xrebateclass": "取引量等による割戻は購入代価の修正。", "xnormalclass": "正常減耗は通常の製造活動に伴う原価か判断。"}};
 function fieldHint(f){return HINTS[q.source?.problemNumber]?.[f.id]||f.hint||('「'+f.label+'」の資料と対応する勘定を確認する。')}
 function diagramHint(d){let fs=d.placements.filter(p=>p.role==='input').map(p=>getF(p.fieldId));return [...new Set(fs.map(f=>fieldHint(f)))].join(' ／ ')||'借方と貸方の対応関係を確認する。'}
 function solutionDiagram(d){let outer=el('section','diagram solved-diagram');outer.append(el('div','diagram-title',d.title));let pm=new Map(d.placements.map(p=>[p.slotId,p]));if(d.type==='tAccount'){let h=el('div','t-head');h.append(el('div','','借方'),el('div','','貸方'));outer.append(h);let ledger=el('div','box-ledger');for(const side of ['debit','credit']){let col=el('div','side');for(const row of d.config[side+'Rows']||[]){let r=el('div','ledger-row');r.append(el('div','ledger-label',row.label));for(const k of ['qty','price','amount'])if(row.slots[k])r.append(el('div','solved-val',answerText(getF(pm.get(row.slots[k]).fieldId))));col.append(r)}ledger.append(col)}outer.append(ledger);for(const ck of (q.grading.consistencyChecks||[]).filter(c=>c.diagramId===d.id)){let ans={};for(const f of q.fields)if(f.role==='input')ans[f.id]=f.answer.value;let b=C.balance(q,ck,ans);outer.append(el('p','solved-total',unit(ck.unit)+'合計：借方 '+Number(b.debit.toPrecision(10))+' / 貸方 '+Number(b.credit.toPrecision(10))))}}return outer}
-function detail(){let e=$('explanation');e.hidden=false;let st=q.steps[stepIndex],v=stepView(st);e.replaceChildren(el('h3','','詳細解説：'+st.title));let idx=q.steps.indexOf(st),qnum=q.source?.problemNumber;let indices=qnum==='2-1'?[[0],[1],[2,4],[3]][idx]:qnum==='2-2'?[[0,1],[0,2],[0,3,4]][idx]:qnum==='2-3'?[[0],[1,2,3,4,5]][idx]:q.explanation.steps.map((_,i)=>i);for(const i of indices||[])if(q.explanation.steps[i])e.append(el('p','',q.explanation.steps[i]));let ids=activeIds(st);for(const id of ids){let f=getF(id);e.append(el('p','',f.label+'：'+fieldHint(f)+' → '+answerText(f)))}
- let accountIds=qnum==='2-1'? (st.id==='all'||st.id==='ext'?st.diagramIds.filter(id=>id.endsWith('-account')):st.id==='pc'?['pc-box','pc-variance-account']:[]):qnum==='2-2'?st.diagramIds.filter(id=>q.diagrams.find(d=>d.id===id).type==='tAccount'):[];if(accountIds.length){e.append(el('h3','','補足：勘定図（解答済み）'));for(const id of accountIds)e.append(solutionDiagram(q.diagrams.find(d=>d.id===id)))}for(let t of q.explanation.mistakes||[])e.append(el('p','muted',t));draft().hintsUsed.push({fieldId:'detail-explanation',at:new Date().toISOString()});save()}
+function detail(){let e=$('explanation');e.hidden=false;let st=q.steps[stepIndex],v=stepView(st);e.replaceChildren(el('h3','','詳細解説：'+st.title));if(guideAvailable()){e.append(el('p','muted','教材の解答・解説 '+sourcePages()+'頁に準拠（簡略数値）'));for(const [i,c] of guideCards().entries()){e.append(el('h3','',(i+1)+' '+c.title),el('p','',c.explain));if(c.account)e.append(guideAccount(c,true));for(const r of c.rows)e.append(el('p','',r.title+'：'+solvedTokens(r.tokens)));for(const t of c.supplement||[])e.append(el('p','muted',t))}let extra=q.source?.problemNumber==='2-1'&&['all','ext'].includes(st.id)?st.diagramIds.filter(id=>id.endsWith('-account')):q.source?.problemNumber==='2-2'?st.diagramIds.filter(id=>q.diagrams.find(d=>d.id===id).type==='tAccount'&&!id.endsWith('-box')):[];if(extra.length){e.append(el('h3','','補足：勘定連携'));for(const id of extra)e.append(solutionDiagram(q.diagrams.find(d=>d.id===id)))}learningDraft().hintsUsed.push({fieldId:'detail-explanation',at:new Date().toISOString()});save();return}let idx=q.steps.indexOf(st),qnum=q.source?.problemNumber;let indices=qnum==='2-1'?[[0],[1],[2,4],[3]][idx]:qnum==='2-2'?[[0,1],[0,2],[0,3,4]][idx]:qnum==='2-3'?[[0],[1,2,3,4,5]][idx]:q.explanation.steps.map((_,i)=>i);for(const i of indices||[])if(q.explanation.steps[i])e.append(el('p','',q.explanation.steps[i]));let ids=activeIds(st);for(const id of ids){let f=getF(id);e.append(el('p','',f.label+'：'+fieldHint(f)+' → '+answerText(f)))}
+ let accountIds=qnum==='2-1'? (st.id==='all'||st.id==='ext'?st.diagramIds.filter(id=>id.endsWith('-account')):st.id==='pc'?['pc-box','pc-variance-account']:[]):qnum==='2-2'?st.diagramIds.filter(id=>q.diagrams.find(d=>d.id===id).type==='tAccount'):[];if(accountIds.length){e.append(el('h3','','補足：勘定図（解答済み）'));for(const id of accountIds)e.append(solutionDiagram(q.diagrams.find(d=>d.id===id)))}for(let t of q.explanation.mistakes||[])e.append(el('p','muted',t));learningDraft().hintsUsed.push({fieldId:'detail-explanation',at:new Date().toISOString()});save()}
 bind('detailBtn',detail);$('studyFilter').addEventListener('change',()=>{state.settings.studyFilter=$('studyFilter').value;choiceList()});$('studyFilter').value=state.settings.studyFilter||'all';
 choiceList();
 })();
